@@ -1,0 +1,12 @@
+{"titulo":"El wasabi que has comido seguramente era falso 🍣",
+"descripcion":"Casi siempre es rábano picante, mostaza y colorante verde. ¿Has probado alguna vez el de verdad? #curiosidades #sushi #sabiasque",
+"tags":["curiosidades","wasabi","sushi","comida japonesa","sabias que"],
+"fuentes":["https://www.atlasobscura.com/foods/real-wasabi","https://www.mentalfloss.com/food/what-exactly-wasabi","https://www.scmp.com/news/asia/east-asia/article/3114031/why-real-wasabi-considered-green-gold-japans-sushi-restaurants"],
+"pronunciar":{"wasabi":"guasabi","15":"quince"},
+"escenas":[["¡El wasabi que has comido","seguramente era falso!"],
+["Casi siempre es rábano picante,","mostaza y colorante verde."],
+["El de verdad es el tallo de una planta japonesa,","muy difícil de cultivar y carísima."],
+["Y tiene otro problema:","recién rallado, pierde casi toda su gracia","en unos 15 minutos."],
+["Por eso, en los buenos restaurantes","lo rallan en el momento."],
+["Así que esa bolita verde del sushi...","lleva años engañándote."]],
+"sfx":[{"escena":0,"palabra":"wasabi","tipo":"pop","tono":420},{"escena":0,"palabra":"falso","tipo":"golpe"},{"escena":1,"palabra":"rábano","tipo":"aire"},{"escena":1,"palabra":"rábano","mas":0.15,"tipo":"pop","tono":560},{"escena":1,"palabra":"mostaza","tipo":"pop","tono":460},{"escena":1,"palabra":"colorante","tipo":"pop","tono":640},{"escena":2,"palabra":"tallo","tipo":"pop","tono":500},{"escena":2,"palabra":"difícil","tipo":"pop","tono":380},{"escena":2,"palabra":"carísima","tipo":"ding"},{"escena":3,"palabra":"problema","tipo":"pop","tono":360},{"escena":3,"palabra":"pierde","tipo":"aire"},{"escena":3,"palabra":"minutos","tipo":"golpe"},{"escena":4,"palabra":"rallan","tipo":"subida"},{"escena":4,"palabra":"momento","tipo":"ding"},{"escena":5,"palabra":"bolita","tipo":"pop","tono":480},{"escena":5,"palabra":"lleva","tipo":"golpe"},{"escena":5,"palabra":"engañándote","tipo":"pop","tono":700}]}
