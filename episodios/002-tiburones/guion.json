@@ -1,0 +1,12 @@
+{"titulo":"Los tiburones son más antiguos que los árboles 🦈",
+"descripcion":"Cuando aparecieron los primeros tiburones, en la Tierra no había ni un solo árbol. ¿Lo sabías? #curiosidades #tiburones #sabiasque",
+"tags":["curiosidades","tiburones","animales","sabias que","prehistoria"],
+"fuentes":["https://www.livescience.com/animals/sharks/are-sharks-really-older-than-trees","https://www.discoverwildlife.com/prehistoric-life/are-sharks-older-than-trees"],
+"pronunciar":{"450":"cuatrocientos cincuenta","60":"sesenta"},
+"escenas":[["¡Los tiburones son más antiguos que los árboles!","Sí, has oído bien."],
+["Los primeros tiburones, o sus parientes más cercanos,","aparecieron hace unos 450 millones de años."],
+["En tierra firme no había ni un solo árbol:","solo musgos y plantas enanas."],
+["Los primeros árboles tardaron en llegar","unos 60 millones de años más."],
+["Los tiburones vieron llegar a los dinosaurios...","y también los vieron desaparecer."],
+["Así que, si algún día te cruzas con uno,","trátalo de usted."]],
+"sfx":[{"escena":0,"palabra":"tiburones","tipo":"pop","tono":420},{"escena":0,"palabra":"árboles","tipo":"pop","tono":620},{"escena":1,"palabra":"aparecieron","tipo":"subida"},{"escena":1,"palabra":"años","tipo":"ding"},{"escena":2,"palabra":"no","tipo":"pop","tono":500},{"escena":2,"palabra":"musgos","tipo":"pop","tono":640},{"escena":3,"palabra":"tardaron","tipo":"subida"},{"escena":3,"palabra":"años","tipo":"ding"},{"escena":4,"palabra":"dinosaurios","tipo":"pop","tono":360},{"escena":4,"palabra":"vieron","n":1,"tipo":"aire"},{"escena":4,"palabra":"desaparecer","tipo":"golpe"},{"escena":5,"palabra":"trátalo","tipo":"pop","tono":520},{"escena":5,"palabra":"usted","tipo":"ding"}]}
