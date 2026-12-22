@@ -1,0 +1,11 @@
+{"titulo":"El oso polar no es blanco: su piel es negra 🐻‍❄️",
+"descripcion":"Su pelo es transparente y su piel es negra. Entonces... ¿por qué lo vemos blanco? #curiosidades #animales #sabiasque",
+"tags":["curiosidades","oso polar","animales","sabias que","naturaleza"],
+"fuentes":["https://www.worldwildlife.org/resources/facts/why-do-polar-bears-have-white-fur-and-10-other-polar-bear-facts/","https://www.nathab.com/blog/do-polar-bears-have-white-fur","https://scienceinsights.org/what-makes-polar-bears-white-clear-fur-black-skin/"],
+"escenas":[["¡El oso polar no es blanco!","Debajo del pelo, su piel es negra."],
+["Y su pelo tampoco es blanco:","es transparente, y muchos pelos están huecos."],
+["La luz rebota por dentro y sale en todas direcciones,","y nosotros lo vemos blanco."],
+["Es el mismo truco de la nieve:","el hielo es transparente, y la nieve parece blanca."],
+["Y otra sorpresa:","los oseznos nacen con la piel rosa."],
+["Así que el oso polar...","es un oso negro muy bien disfrazado."]],
+"sfx":[{"escena":0,"palabra":"polar","tipo":"pop","tono":400},{"escena":0,"palabra":"debajo","tipo":"aire"},{"escena":0,"palabra":"negra","tipo":"golpe"},{"escena":1,"palabra":"transparente","tipo":"ding"},{"escena":1,"palabra":"huecos","tipo":"pop","tono":600},{"escena":2,"palabra":"rebota","tipo":"subida"},{"escena":2,"palabra":"blanco","tipo":"ding"},{"escena":3,"palabra":"truco","tipo":"pop","tono":480},{"escena":3,"palabra":"nieve","n":1,"tipo":"golpe"},{"escena":4,"palabra":"sorpresa","tipo":"pop","tono":420},{"escena":4,"palabra":"rosa","tipo":"ding"},{"escena":5,"palabra":"oso","tipo":"pop","tono":380},{"escena":5,"palabra":"disfrazado","tipo":"aire"}]}

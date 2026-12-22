@@ -1,0 +1,12 @@
+{"titulo":"La piña no crece en un árbol 🍍",
+"descripcion":"Sale del suelo, solo una por planta, y tarda más de un año. ¿Tú qué creías? #curiosidades #piña #sabiasque",
+"tags":["curiosidades","piña","fruta","sabias que","naturaleza"],
+"fuentes":["https://ask.ifas.ufl.edu/publication/MG055","https://www.livescience.com/44499-how-do-pineapples-grow.html","https://www.gardeningknowhow.com/edible/fruits/pineapples/care-of-pineapple-plants.htm"],
+"pronunciar":{"200":"doscientas","18":"dieciocho"},
+"escenas":[["¡La piña no crece en un árbol!","Crece casi a ras de suelo."],
+["Sale del centro de una planta con pinchos,","como si llevara una corona."],
+["Y no es una sola fruta:","son hasta 200 flores que se han pegado entre sí."],
+["Por eso tiene esos cuadraditos.","Cada uno fue una flor."],
+["Encima, cada planta da una sola piña,","y tarda unos 18 meses."],
+["Así que, la próxima vez que la pongas en la pizza...","al menos, pídele perdón."]],
+"sfx":[{"escena":0,"palabra":"piña","tipo":"pop","tono":420},{"escena":0,"palabra":"árbol","tipo":"golpe"},{"escena":0,"palabra":"suelo","tipo":"pop","tono":520},{"escena":1,"palabra":"centro","tipo":"subida"},{"escena":1,"palabra":"corona","tipo":"ding"},{"escena":2,"palabra":"flores","tipo":"subida"},{"escena":2,"palabra":"pegado","tipo":"golpe"},{"escena":3,"palabra":"cuadraditos","tipo":"pop","tono":560},{"escena":3,"palabra":"flor","tipo":"ding"},{"escena":4,"palabra":"sola","tipo":"pop","tono":460},{"escena":4,"palabra":"meses","tipo":"ding"},{"escena":5,"palabra":"pizza","tipo":"golpe"},{"escena":5,"palabra":"perdón","tipo":"pop","tono":380}]}

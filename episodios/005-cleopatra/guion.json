@@ -1,0 +1,12 @@
+{"titulo":"Cleopatra vivió más cerca de la Luna que de las pirámides 🏺",
+"descripcion":"Cuando nació Cleopatra, la Gran Pirámide ya tenía unos 2500 años. ¿Te lo esperabas? #curiosidades #historia #sabiasque",
+"tags":["curiosidades","cleopatra","egipto","historia","sabias que"],
+"fuentes":["https://www.worldatlas.com/articles/so-cleopatra-lived-closer-in-time-to-the-first-lunar-landing-than-the-great-pyramids.html","https://historycollection.com/cleopatra-moon-landing-pyramids-timeline/"],
+"pronunciar":{"2500":"dos mil quinientos","2000":"dos mil","500":"quinientos"},
+"escenas":[["¡Cleopatra vivió más cerca del viaje a la Luna","que de la construcción de la Gran Pirámide!"],
+["Cuando ella nació, la pirámide","ya tenía casi 2500 años."],
+["Para Cleopatra ya era una antigüedad.","Una ruina famosa, igual que para ti."],
+["En cambio, desde su época hasta que pisamos la Luna","pasaron unos 2000 años."],
+["O sea, que le ganamos a la pirámide","por casi 500 años."],
+["Así que, si Cleopatra levantara la cabeza...","se haría fotos con las pirámides."]],
+"sfx":[{"escena":0,"palabra":"Cleopatra","tipo":"pop","tono":420},{"escena":0,"palabra":"Luna","tipo":"ding"},{"escena":0,"palabra":"Pirámide","tipo":"golpe"},{"escena":1,"palabra":"nació","tipo":"pop","tono":640},{"escena":1,"palabra":"tenía","tipo":"subida"},{"escena":1,"palabra":"años","tipo":"golpe"},{"escena":2,"palabra":"antigüedad","tipo":"pop","tono":500},{"escena":2,"palabra":"ti","tipo":"ding"},{"escena":3,"palabra":"cambio","tipo":"aire"},{"escena":3,"palabra":"pisamos","tipo":"golpe"},{"escena":3,"palabra":"años","tipo":"ding"},{"escena":4,"palabra":"ganamos","tipo":"subida"},{"escena":4,"palabra":"años","tipo":"ding"},{"escena":5,"palabra":"levantara","tipo":"aire"},{"escena":5,"palabra":"fotos","tipo":"pop","tono":700},{"escena":5,"palabra":"pirámides","tipo":"pop","tono":760}]}
