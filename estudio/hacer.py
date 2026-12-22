@@ -1,22 +1,35 @@
-"""Uso: python3 estudio/hacer.py episodios/NNN-nombre voz | fotos [t1 t2 ...] | video"""
+"""Uso: python3 estudio/hacer.py episodios/NNN-nombre voz | escuchar | fotos [t1 t2 ...] | video"""
 import sys,os,json,subprocess,re,shutil
 import numpy as np,soundfile as sf
 AQUI=os.path.dirname(os.path.abspath(__file__));EP=os.path.abspath(sys.argv[1]);CMD=sys.argv[2]
 TMP='/tmp/estudio/'+os.path.basename(EP);os.makedirs(TMP,exist_ok=True);MOD=os.path.expanduser('~/.cache/estudio');os.makedirs(MOD,exist_ok=True)
 G=json.load(open(EP+'/guion.json'))
+def bajar(grupo,n):
+  if not os.path.isdir(f'{MOD}/{n}'):
+    subprocess.run(['curl','-fsSL','-o',f'{MOD}/{n}.tbz',f'https://github.com/k2-fsa/sherpa-onnx/releases/download/{grupo}/{n}.tar.bz2'],check=True);subprocess.run(['tar','xjf',f'{MOD}/{n}.tbz','-C',MOD],check=True);os.remove(f'{MOD}/{n}.tbz')
+  return f'{MOD}/{n}'
+def escuchar():   # transcribe la narracion para detectar palabras mal dichas
+  import sherpa_onnx as so
+  from scipy.signal import resample_poly
+  from math import gcd
+  w=bajar('asr-models','sherpa-onnx-whisper-small')+'/small-';R=so.OfflineRecognizer.from_whisper(encoder=w+'encoder.int8.onnx',decoder=w+'decoder.int8.onnx',tokens=w+'tokens.txt',language='es',num_threads=os.cpu_count() or 2)
+  d=json.load(open(TMP+'/t.json'));v,sr=sf.read(TMP+'/voz.wav');b=d['sc']+[d['end']];g=gcd(16000,sr)
+  for i,ph in enumerate(G['escenas']):
+    x=resample_poly(v[int(b[i]*sr):int(b[i+1]*sr)],16000//g,sr//g).astype(np.float32);S=R.create_stream();S.accept_waveform(16000,np.concatenate([np.zeros(4000,np.float32),x,np.zeros(8000,np.float32)]));R.decode_stream(S);print(i,'GUION:',' '.join(ph));print('  SE OYE:',S.result.text.strip())
 def voz():
-  for f in('kokoro-v1.0.onnx','voices-v1.0.bin'):
-    if not os.path.exists(f'{MOD}/{f}'):
-      subprocess.run(['curl','-fsSL','-o',f'{MOD}/{f}.tmp','https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/'+f],check=True);os.rename(f'{MOD}/{f}.tmp',f'{MOD}/{f}')
-  from kokoro_onnx import Kokoro
-  K=Kokoro(MOD+'/kokoro-v1.0.onnx',MOD+'/voices-v1.0.bin');pr=G.get('pronunciar',{});limpio=lambda x:x.strip('¿?¡!.,:;…')
+  import sherpa_onnx as so
+  d=bajar('tts-models','sherpa-onnx-supertonic-3-tts-int8-2026-05-11')+'/'
+  T=so.OfflineTts(so.OfflineTtsConfig(model=so.OfflineTtsModelConfig(supertonic=so.OfflineTtsSupertonicModelConfig(duration_predictor=d+'duration_predictor.int8.onnx',text_encoder=d+'text_encoder.int8.onnx',vector_estimator=d+'vector_estimator.int8.onnx',vocoder=d+'vocoder.int8.onnx',tts_json=d+'tts.json',unicode_indexer=d+'unicode_indexer.bin',voice_style=d+'voice.bin'),num_threads=os.cpu_count() or 2)))
+  def habla(p):   # VOZ DEL CANAL (elegida por Illan): Supertonic 3, sid 5, velocidad 1.08. No cambiar.
+    c=so.GenerationConfig();c.sid=5;c.speed=1.08;c.num_steps=16;c.extra={'lang':'es'};return np.array(T.generate(p,c).samples)
+  pr=G.get('pronunciar',{});limpio=lambda x:x.strip('¿?¡!.,:;…')
   dice=lambda x:x.replace(limpio(x),pr[limpio(x)]) if limpio(x) in pr else x
-  sr=24000;out=[np.zeros(int(.25*sr))];t=.25;W=[];sc=[]
+  sr=T.sample_rate;out=[np.zeros(int(.25*sr))];t=.25;W=[];sc=[]
   for i,ph in enumerate(G['escenas']):
     sc.append(0 if i==0 else t-.12)
     for j,p in enumerate(ph):
-      ws=p.split();hab=[dice(x) for x in ws];x=K.create(' '.join(hab),voice='em_santa',speed=1.32,lang='es')[0]
-      k=np.where(abs(x)>.012)[0];x=x[max(0,k[0]-400):k[-1]+1200];d=len(x)/sr;L=[len(limpio(h))+1.6 for h in hab];c=t;ch=[];n=0
+      ws=p.split();hab=[dice(x) for x in ws];x=habla(' '.join(hab))
+      k=np.where(abs(x)>.012)[0];x=x[max(0,k[0]-700):k[-1]+2200];d=len(x)/sr;L=[len(limpio(h))+1.6 for h in hab];c=t;ch=[];n=0
       for q,l in zip(ws,L):
         if ch and n+len(q)>19:W.append(ch);ch=[];n=0
         ch.append([q,round(c,3),i]);n+=len(q)+1;c+=(d-.05)*l/sum(L)
@@ -42,7 +55,7 @@ def fotos(ts):
   n=len(ts);c=min(6,n);subprocess.run(['ffmpeg','-v','error','-y','-i',TMP+'/f%02d.jpg','-vf',f"select='lt(n,{n})',scale=400:-1,tile={c}x{-(-n//c)}",'-frames:v','1',TMP+'/hoja.jpg'],check=True);print(TMP+'/hoja.jpg',[round(t,2) for t in ts])
 def sonido():
   from scipy.signal import resample_poly,butter,lfilter
-  sr=44100;d=json.load(open(TMP+'/t.json'));v,_=sf.read(TMP+'/voz.wav');v=resample_poly(v,147,80);N=len(v);m=np.zeros(N+sr*2);fx=np.zeros(N+sr*2);num=int(re.match(r'\d+',os.path.basename(EP))[0]);rg=np.random.default_rng(num);PI2=2*np.pi
+  sr=44100;d=json.load(open(TMP+'/t.json'));v,sv=sf.read(TMP+'/voz.wav');v=v if sv==sr else resample_poly(v,sr,sv);N=len(v);m=np.zeros(N+sr*2);fx=np.zeros(N+sr*2);num=int(re.match(r'\d+',os.path.basename(EP))[0]);rg=np.random.default_rng(num);PI2=2*np.pi
   def add(b,t,x):
     i=int(max(0,t)*sr);n=max(0,min(len(x),len(b)-i));b[i:i+n]+=x[:n]
   def pl(f,l=.5,a=1):
@@ -89,4 +102,5 @@ def video():
 if CMD=='voz':voz()
 elif CMD=='fotos':fotos([float(x) for x in sys.argv[3:]])
 elif CMD=='video':video()
+elif CMD=='escuchar':escuchar()
 elif CMD=='_trozo':trozo(int(sys.argv[3]),int(sys.argv[4]),sys.argv[5])
