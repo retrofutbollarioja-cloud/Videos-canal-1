@@ -6,6 +6,6 @@
 ["Lo curioso es que la flor","sale arriba, a la luz del sol."],
 ["Cuando se marchita, le crece un tallo hacia abajo","que se clava en el suelo."],
 ["Y ahí, a oscuras,","se va formando la cáscara."],
-["Otra sorpresa: no es un fruto seco.","Es una legumbre, prima del garbanzo."],
+["Otra sorpresa:","no es un fruto seco.","Es una legumbre, prima del garbanzo."],
 ["O sea, que la crema de cacahuete...","es casi un puré de lentejas."]],
 "sfx":[{"escena":0,"palabra":"cacahuete","tipo":"pop","tono":420},{"escena":0,"palabra":"árbol","tipo":"golpe"},{"escena":0,"palabra":"tierra","tipo":"ding"},{"escena":1,"palabra":"flor","tipo":"pop","tono":620},{"escena":1,"palabra":"arriba","tipo":"subida"},{"escena":2,"palabra":"marchita","tipo":"aire"},{"escena":2,"palabra":"clava","tipo":"golpe"},{"escena":3,"palabra":"oscuras","tipo":"pop","tono":300},{"escena":3,"palabra":"cáscara","tipo":"ding"},{"escena":4,"palabra":"sorpresa","tipo":"pop","tono":480},{"escena":4,"palabra":"legumbre","tipo":"ding"},{"escena":5,"palabra":"crema","tipo":"pop","tono":420},{"escena":5,"palabra":"lentejas","tipo":"golpe"}]}

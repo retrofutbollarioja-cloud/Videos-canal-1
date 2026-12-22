@@ -10,7 +10,7 @@ Canal de YouTube Shorts en español de España. Dos tipos de tema: **datos curio
 2. **Comprobar.** Todo dato se contrasta con al menos dos fuentes fiables (universidades, museos, revistas científicas, National Geographic, Smithsonian, Britannica). Si los expertos discrepan, se dice o se cambia de tema. Fuentes en `guion.json`.
 3. **Guion** (`episodios/NNN-nombre/guion.json`). 5-7 escenas, 45-70 palabras. La primera frase ES el dato sorprendente, sin saludo. Luego por qué, un detalle extra que sorprenda y un remate con gracia o una pregunta. Frases cortas, tono hablado. Las cifras van en número en el texto y en letra en `pronunciar`; ahí van también las palabras extranjeras escritas como suenan (`"wombat":"guómbat"`).
 4. **Voz:** `python3 estudio/hacer.py episodios/NNN-nombre voz`. Siempre la voz del canal, elegida por Illan (Supertonic 3, voz 5, velocidad 1.08); ya está puesta en el programa, no cambiarla. Después, `... escuchar` transcribe lo que se oye: si una palabra sale mal, escríbela como suena en `pronunciar` o cambia la frase, y repite.
-5. **Escenas** (`escenas.js`, `const A=[t=>..., ...]`, una función por escena, t = segundos desde que empieza). Usa `w(escena,'palabra',n)` para que cada cosa aparezca justo cuando se dice. Referencias: `episodios/002-tiburones/escenas.js` y `episodios/001-wombat/escenas_ejemplo.js`. Ayudas en `estudio/lib.js` (fondos, cube, head/body del wombat, tag, burst, bubbles, stars, tree, hills, grass...).
+5. **Escenas** (`escenas.js`, `const A=[t=>..., ...]`, una función por escena, t = segundos desde que empieza). Usa `w(escena,'palabra',n)` para que cada cosa aparezca justo cuando se dice. Referencias: `episodios/008-camello/escenas.js` y `episodios/001-wombat/escenas_ejemplo.js`. Ayudas en `estudio/lib.js` (fondos, cube, head/body del wombat, tag, burst, bubbles, stars, tree, hills, grass...).
 6. **Mirar:** `... fotos` y abrir la hoja; `... fotos 3.2 7.8` para instantes concretos. Corregir y repetir hasta que quede bien.
 7. **Vídeo:** `... video` lo deja en `videos/NNN-nombre.mp4`. Sacar 4 fotogramas del mp4 y mirarlos; comprobar que hay audio y que dura 18-40 s.
 
@@ -25,5 +25,5 @@ Canal de YouTube Shorts en español de España. Dos tipos de tema: **datos curio
 ## Publicar
 - El mp4 se sube a este repositorio y su enlace es `https://raw.githubusercontent.com/retrofutbollarioja-cloud/Videos-canal-1/main/videos/NNN-nombre.mp4`.
 - Metricool: marca 9121379, red youtube, tipo short, público, `madeForKids` false, `isAiGeneratedContent` false (son dibujos, no parece real), categoría EDUCATION. Título de menos de 70 letras con un emoji. Descripción de una o dos frases, una pregunta y 3 hashtags.
-- Horas: 14:00 y 20:30 (Europe/Madrid).
+- Illan canceló la tarea de 2 al día (22-12-2026). Publicar solo cuando lo pida. Plan gratis de Metricool: 20 publicaciones al mes.
 - Apuntar cada vídeo en `registro.md`.
