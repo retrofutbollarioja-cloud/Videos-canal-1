@@ -8,3 +8,4 @@
 | 005 | Cleopatra, más cerca de la Luna que de las pirámides | 2026-12-22 23:32 |
 | 006 | La piña no crece en un árbol | 2026-12-22 23:33 |
 | 007 | En Venus un día dura más que un año | 2026-12-22 23:39 |
+| 008 | El camello no guarda agua en la joroba | 2026-12-22 23:40 |
