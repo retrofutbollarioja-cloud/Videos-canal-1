@@ -1,0 +1,12 @@
+{"titulo":"El cruasán no nació en Francia 🥐",
+"descripcion":"Su abuelo es austriaco y llegó a París hacia 1839. ¿Lo sabías? #curiosidades #comida #sabiasque",
+"tags":["curiosidades","cruasan","comida","historia","sabias que"],
+"fuentes":["https://www.smithsonianmag.com/arts-culture/croissant-really-french-180955130/","https://ice.edu/blog/brief-history-croissant","https://europeana.eu/mt/stories/the-history-of-the-croissant"],
+"pronunciar":{"Kipferl":"quípferl","1839":"mil ochocientos treinta y nueve","August":"Áugust","Zang":"Tsang"},
+"escenas":[["¡El cruasán no nació en Francia!","Su abuelo es de Viena, en Austria."],
+["Se llama Kipferl:","un panecillo con forma de media luna."],
+["Hacia 1839, un austriaco llamado August Zang","abrió una panadería en París."],
+["Los parisinos se volvieron locos,","y los panaderos empezaron a copiarlo."],
+["El toque francés vino después:","el hojaldre con mucha mantequilla."],
+["Así que el cruasán es francés...","de adopción."]],
+"sfx":[{"escena":0,"palabra":"cruasán","tipo":"pop","tono":420},{"escena":0,"palabra":"Francia","tipo":"golpe"},{"escena":0,"palabra":"abuelo","tipo":"pop","tono":360},{"escena":1,"palabra":"Kipferl","tipo":"ding"},{"escena":1,"palabra":"luna","tipo":"pop","tono":640},{"escena":2,"palabra":"llamado","tipo":"pop","tono":440},{"escena":2,"palabra":"panadería","tipo":"ding"},{"escena":3,"palabra":"locos","tipo":"subida"},{"escena":3,"palabra":"copiarlo","tipo":"pop","tono":560},{"escena":4,"palabra":"hojaldre","tipo":"subida"},{"escena":4,"palabra":"mantequilla","tipo":"golpe"},{"escena":5,"palabra":"francés","tipo":"pop","tono":480},{"escena":5,"palabra":"adopción","tipo":"ding"}]}

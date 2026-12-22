@@ -1,0 +1,12 @@
+{"titulo":"El camello no guarda agua en la joroba 🐫",
+"descripcion":"Lleva toda la vida engañándonos. ¿Qué creías tú que tenía dentro? #curiosidades #animales #sabiasque",
+"tags":["curiosidades","camello","animales","desierto","sabias que"],
+"fuentes":["https://www.loc.gov/everyday-mysteries/zoology/item/how-much-water-does-a-camels-hump-hold/","https://earthsky.org/earth/do-camels-store-water-in-there-humps","https://animals.howstuffworks.com/mammals/camel-go-without-water1.htm"],
+"pronunciar":{"100":"cien"},
+"escenas":[["¡El camello no guarda agua en la joroba!","Lo que lleva ahí es grasa."],
+["Es su despensa:","cuando no hay comida, tira de ella."],
+["Y si pasa mucha hambre,","la joroba se le desinfla y se cae hacia un lado."],
+["¿Y el agua?","Cuando encuentra, bebe unos 100 litros en pocos minutos."],
+["Sus glóbulos rojos son ovalados","y se hinchan como globos sin reventar."],
+["O sea, que lleva encima la merienda...","no la cantimplora."]],
+"sfx":[{"escena":0,"palabra":"camello","tipo":"pop","tono":380},{"escena":0,"palabra":"joroba","tipo":"golpe"},{"escena":0,"palabra":"grasa","tipo":"ding"},{"escena":1,"palabra":"despensa","tipo":"pop","tono":520},{"escena":1,"palabra":"tira","tipo":"pop","tono":420},{"escena":2,"palabra":"desinfla","tipo":"aire"},{"escena":2,"palabra":"lado","tipo":"golpe"},{"escena":3,"palabra":"agua","tipo":"pop","tono":600},{"escena":3,"palabra":"bebe","tipo":"subida"},{"escena":3,"palabra":"minutos","tipo":"ding"},{"escena":4,"palabra":"ovalados","tipo":"pop","tono":460},{"escena":4,"palabra":"hinchan","tipo":"subida"},{"escena":5,"palabra":"merienda","tipo":"ding"},{"escena":5,"palabra":"cantimplora","tipo":"golpe"}]}

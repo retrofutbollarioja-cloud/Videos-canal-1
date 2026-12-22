@@ -1,0 +1,12 @@
+{"titulo":"En Venus, un día dura más que un año 🪐",
+"descripcion":"Da una vuelta al Sol antes de terminar de girar sobre sí mismo. ¿Aguantarías un lunes allí? #curiosidades #espacio #sabiasque",
+"tags":["curiosidades","venus","espacio","planetas","sabias que"],
+"fuentes":["https://spaceplace.nasa.gov/all-about-venus/en/","https://www.snopes.com/fact-check/one-day-on-venus-is-longer-than-a-year-on-venus/"],
+"pronunciar":{"243":"doscientos cuarenta y tres","225":"doscientos veinticinco"},
+"escenas":[["¡En Venus, un día dura más que un año!","Y no es ninguna trampa."],
+["Un día es lo que tarda un planeta","en girar sobre sí mismo."],
+["Venus es lentísimo:","necesita 243 días de los nuestros."],
+["Pero en dar la vuelta al Sol","solo tarda 225."],
+["Y encima gira al revés:","allí el Sol sale por el oeste."],
+["Así que, si odias los lunes...","ni se te ocurra mudarte a Venus."]],
+"sfx":[{"escena":0,"palabra":"Venus","tipo":"pop","tono":420},{"escena":0,"palabra":"año","tipo":"golpe"},{"escena":1,"palabra":"girar","tipo":"aire"},{"escena":2,"palabra":"lentísimo","tipo":"pop","tono":300},{"escena":2,"palabra":"necesita","tipo":"subida"},{"escena":2,"palabra":"nuestros","tipo":"ding"},{"escena":3,"palabra":"vuelta","tipo":"aire"},{"escena":3,"palabra":"225","mas":0.7,"tipo":"ding"},{"escena":4,"palabra":"revés","tipo":"aire"},{"escena":4,"palabra":"oeste","tipo":"golpe"},{"escena":5,"palabra":"lunes","tipo":"golpe"},{"escena":5,"palabra":"Venus","tipo":"pop","tono":360}]}

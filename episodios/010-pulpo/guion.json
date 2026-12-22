@@ -1,0 +1,11 @@
+{"titulo":"El pulpo tiene 3 corazones y la sangre azul 🐙",
+"descripcion":"Y cuando nada, uno de ellos se le para. ¿Lo sabías? #curiosidades #animales #sabiasque",
+"tags":["curiosidades","pulpo","animales","mar","sabias que"],
+"fuentes":["https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/","https://www.sheddaquarium.org/stories/eight-strange-and-wonderful-facts-about-octopuses","https://www.livescience.com/how-many-hearts-does-an-octopus-have"],
+"escenas":[["¡El pulpo tiene tres corazones!","Y encima, la sangre azul."],
+["Dos corazones llevan la sangre a las branquias.","El tercero la reparte por todo el cuerpo."],
+["Lo raro viene ahora:","cuando nada, ese corazón se le para."],
+["Por eso se cansa enseguida","y prefiere ir andando por el fondo."],
+["¿Y por qué azul?","Porque su sangre lleva cobre, y la nuestra, hierro."],
+["O sea, que es de sangre azul...","y con amor de sobra para tres."]],
+"sfx":[{"escena":0,"palabra":"pulpo","tipo":"pop","tono":380},{"escena":0,"palabra":"corazones","tipo":"ding"},{"escena":0,"palabra":"azul","tipo":"golpe"},{"escena":1,"palabra":"Dos","tipo":"pop","tono":480},{"escena":1,"palabra":"tercero","tipo":"pop","tono":360},{"escena":2,"palabra":"nada","tipo":"aire"},{"escena":2,"palabra":"para","tipo":"golpe"},{"escena":3,"palabra":"cansa","tipo":"pop","tono":300},{"escena":3,"palabra":"andando","tipo":"subida"},{"escena":4,"palabra":"cobre","tipo":"ding"},{"escena":4,"palabra":"hierro","tipo":"golpe"},{"escena":5,"palabra":"azul","tipo":"ding"},{"escena":5,"palabra":"tres","tipo":"pop","tono":640}]}

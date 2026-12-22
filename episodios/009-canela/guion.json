@@ -1,0 +1,11 @@
+{"titulo":"La canela que comes es corteza de árbol 🪵",
+"descripcion":"Le quitan la corteza, la secan y se enrolla sola. ¿Lo sabías? #curiosidades #comida #sabiasque",
+"tags":["curiosidades","canela","comida","especias","sabias que"],
+"fuentes":["https://www.aljazeera.com/features/2021/10/18/harvesting-true-cinnamon-the-story-of-the-ceylon-spice","https://www.saveur.com/article/Kitchen/A-Pure-Food","https://science.howstuffworks.com/life/botany/cinnamon1.htm"],
+"escenas":[["¡La canela que comes es corteza de árbol!","Sí, como lo oyes: madera de postre."],
+["Primero cortan las ramas","y les raspan la capa de fuera."],
+["Luego sacan la corteza de dentro,","en tiras muy finas."],
+["Y aquí viene lo mejor:","al secarse, se enrolla ella sola."],
+["¿Y el árbol?","Tranquilo: vuelve a echar ramas nuevas."],
+["Así que tu arroz con leche...","lleva un trocito de bosque."]],
+"sfx":[{"escena":0,"palabra":"canela","tipo":"pop","tono":420},{"escena":0,"palabra":"corteza","tipo":"golpe"},{"escena":0,"palabra":"postre","tipo":"ding"},{"escena":1,"palabra":"cortan","tipo":"golpe"},{"escena":1,"palabra":"raspan","tipo":"aire"},{"escena":2,"palabra":"sacan","tipo":"aire"},{"escena":2,"palabra":"tiras","tipo":"pop","tono":560},{"escena":3,"palabra":"mejor","tipo":"pop","tono":480},{"escena":3,"palabra":"enrolla","tipo":"subida"},{"escena":3,"palabra":"sola","tipo":"ding"},{"escena":4,"palabra":"árbol","tipo":"pop","tono":360},{"escena":4,"palabra":"vuelve","tipo":"subida"},{"escena":4,"palabra":"nuevas","tipo":"ding"},{"escena":5,"palabra":"leche","tipo":"pop","tono":420},{"escena":5,"palabra":"bosque","tipo":"ding"}]}
