@@ -1,4 +1,23 @@
-# Ideas (comprobar siempre antes de usarlas)
-Se cree una cosa y es otra: la joroba del camello no guarda agua · el avestruz no esconde la cabeza · los vikingos no llevaban cuernos · la caja negra del avión es naranja · los toros no se enfadan por el rojo · la Gran Muralla no se ve a simple vista desde la Luna · los murciélagos no son ciegos · los peces recuerdan más de 3 segundos · el cruasán no nació en Francia · los rayos sí caen dos veces en el mismo sitio · la piel del oso polar es negra
-Cómo se hace o crece de verdad: el corcho sin talar el árbol · la canela es corteza · el cacahuete crece bajo tierra · la piña no crece en un árbol · el anacardo cuelga de una fruta · cómo se forma una perla
-Datos: el pulpo tiene tres corazones · en Venus el día dura más que el año · la fresa no es una baya y el plátano sí · los flamencos nacen grises · las nutrias se dan la mano al dormir · Cleopatra vivió más cerca de la llegada a la Luna que de las pirámides
+# Ideas
+
+## Aprobadas por Illan (22-12-2026): hacerlas en este orden y borrar cada una al usarla
+1. El oso polar tiene la piel negra
+2. Cleopatra vivió más cerca de la llegada a la Luna que de la construcción de la Gran Pirámide
+3. La piña no crece en un árbol
+4. En Venus, un día dura más que un año
+5. El camello no guarda agua en la joroba
+6. La canela que comes es corteza de árbol
+7. El pulpo tiene tres corazones y la sangre azul
+8. El cruasán no nació en Francia
+9. Los flamencos nacen grises
+10. Al toro le da igual que el capote sea rojo
+11. El cacahuete crece bajo tierra
+12. Las nutrias marinas se dan la mano para no separarse
+
+(Comprobar siempre el dato. Si no se sostiene, pasar a la siguiente y decírselo a Illan. Al toro: contar solo el dato de la vista, sin escenas de violencia ni opinar sobre la tauromaquia.)
+
+## Descartadas por Illan: NO hacer
+Caja negra naranja · vikingos sin cuernos · avestruz · memoria de los peces · corcho · anacardo · perlas · plátano y fresa como bayas
+
+## Propuestas sin aprobar
+(Cuando queden 4 o menos aprobadas, apuntar aquí 10 ideas nuevas del mismo estilo y enviárselas numeradas a Illan para que elija.)

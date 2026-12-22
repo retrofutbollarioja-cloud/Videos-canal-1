@@ -6,7 +6,7 @@ Canal de YouTube Shorts en español de España. Dos tipos de tema: **datos curio
 `pip install --break-system-packages sherpa-onnx soundfile scipy playwright` (el navegador es google-chrome; ffmpeg ya está). El modelo de voz se descarga solo la primera vez.
 
 ## Pasos
-1. **Tema.** Mira `registro.md` y no repitas. Elige de `ideas.md` o busca otro mejor. Que en una frase haga decir "¿en serio?".
+1. **Tema.** Mira `registro.md` y no repitas. Haz las ideas aprobadas de `ideas.md`, en orden. Nunca uses las descartadas. Si se acaban las aprobadas, elige una de las propuestas y díselo a Illan al enviarle el vídeo. Que en una frase haga decir "¿en serio?".
 2. **Comprobar.** Todo dato se contrasta con al menos dos fuentes fiables (universidades, museos, revistas científicas, National Geographic, Smithsonian, Britannica). Si los expertos discrepan, se dice o se cambia de tema. Fuentes en `guion.json`.
 3. **Guion** (`episodios/NNN-nombre/guion.json`). 5-7 escenas, 45-70 palabras. La primera frase ES el dato sorprendente, sin saludo. Luego por qué, un detalle extra que sorprenda y un remate con gracia o una pregunta. Frases cortas, tono hablado. Las cifras van en número en el texto y en letra en `pronunciar`; ahí van también las palabras extranjeras escritas como suenan (`"wombat":"guómbat"`).
 4. **Voz:** `python3 estudio/hacer.py episodios/NNN-nombre voz`. Siempre la voz del canal, elegida por Illan (Supertonic 3, voz 5, velocidad 1.08); ya está puesta en el programa, no cambiarla. Después, `... escuchar` transcribe lo que se oye: si una palabra sale mal, escríbela como suena en `pronunciar` o cambia la frase, y repite.
