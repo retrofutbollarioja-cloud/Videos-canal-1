@@ -1,0 +1,11 @@
+{"titulo":"Al toro le da igual el color rojo 🐂",
+"descripcion":"No ve el rojo como tú: lo que le llama es el movimiento. ¿Lo sabías? #curiosidades #animales #sabiasque",
+"tags":["curiosidades","toro","animales","colores","sabias que"],
+"fuentes":["https://ohioline.osu.edu/factsheet/1029","https://www.livescience.com/33700-bulls-charge-red.html","https://wtamu.edu/~cbaird/sq/2012/12/12/what-is-it-about-red-that-makes-bulls-so-angry/"],
+"escenas":[["¡Al toro le da igual el color rojo!","De hecho, ni lo ve como tú."],
+["Tus ojos tienen tres tipos de receptores de color.","Los del toro, solo dos."],
+["Le falta el del rojo:","para él es más bien marrón o gris."],
+["Entonces, ¿qué le llama la atención?","El movimiento."],
+["Una tela azul que se agita","le interesa más que una roja quieta."],
+["Así que puedes ir de rojo por el campo...","pero no te pongas a bailar."]],
+"sfx":[{"escena":0,"palabra":"toro","tipo":"pop","tono":320},{"escena":0,"palabra":"rojo","tipo":"golpe"},{"escena":1,"palabra":"tres","tipo":"ding"},{"escena":1,"palabra":"dos","tipo":"pop","tono":400},{"escena":2,"palabra":"falta","tipo":"aire"},{"escena":2,"palabra":"gris","tipo":"golpe"},{"escena":3,"palabra":"llama","tipo":"pop","tono":520},{"escena":3,"palabra":"movimiento","tipo":"subida"},{"escena":4,"palabra":"azul","tipo":"pop","tono":480},{"escena":4,"palabra":"quieta","tipo":"pop","tono":300},{"escena":5,"palabra":"campo","tipo":"pop","tono":440},{"escena":5,"palabra":"bailar","tipo":"ding"}]}

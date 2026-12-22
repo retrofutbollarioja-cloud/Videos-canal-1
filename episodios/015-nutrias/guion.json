@@ -1,0 +1,12 @@
+{"titulo":"Las nutrias marinas se dan la mano al dormir 🦦",
+"descripcion":"Lo hacen pocas veces, pero lo hacen. Y guardan una piedra en el bolsillo. ¿Lo sabías? #curiosidades #animales #sabiasque",
+"tags":["curiosidades","nutrias","animales","mar","sabias que"],
+"fuentes":["https://discovermagazine.com/planet-earth/sea-otters-hold-hands-while-sleeping-and-they-even-cuddle","https://www.ifaw.org/uk/animals/sea-otters","https://www.doi.gov/blog/12-facts-about-otters-sea-otter-awareness-week"],
+"pronunciar":{"1000":"mil"},
+"escenas":[["¡Las nutrias marinas a veces duermen","dadas de la mano!"],
+["Duermen flotando boca arriba,","y así no se las lleva la corriente."],
+["Pero no lo hacen siempre.","Su truco más normal son las algas:"],
+["se enrollan en ellas","como si fueran una manta con ancla."],
+["Y tienen un bolsillo bajo el brazo,","donde guardan comida y su piedra."],
+["Duermen de la mano y llevan bolsillo...","Yo quiero ser nutria."]],
+"sfx":[{"escena":0,"palabra":"nutrias","tipo":"pop","tono":420},{"escena":0,"palabra":"mano","tipo":"ding"},{"escena":1,"palabra":"flotando","tipo":"pop","tono":360},{"escena":1,"palabra":"corriente","tipo":"aire"},{"escena":2,"palabra":"siempre","tipo":"golpe"},{"escena":2,"palabra":"algas","tipo":"pop","tono":520},{"escena":3,"palabra":"enrollan","tipo":"subida"},{"escena":3,"palabra":"ancla","tipo":"golpe"},{"escena":4,"palabra":"bolsillo","tipo":"pop","tono":480},{"escena":4,"palabra":"comida","tipo":"pop","tono":560},{"escena":4,"palabra":"piedra","tipo":"ding"},{"escena":5,"palabra":"mano","tipo":"pop","tono":440},{"escena":5,"palabra":"nutria","tipo":"ding"}]}
