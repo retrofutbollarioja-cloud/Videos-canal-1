@@ -1,0 +1,118 @@
+{
+"titulo": "La Torre Eiffel crece en verano ☀️",
+"descripcion": "Con el calor se estira y con el frío se encoge. ¿Lo sabías? #curiosidades #paris #sabiasque",
+"tags": [
+"curiosidades",
+"torre eiffel",
+"paris",
+"ciencia",
+"sabias que"
+],
+"fuentes": [
+"https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size",
+"https://www.sortiraparis.com/en/what-to-visit-in-paris/history-heritage/articles/331658-anecdote-did-you-know-the-eiffel-tower-changes-size-with-the-weather-heat-season",
+"https://www.yahoo.com/news/articles/eiffel-tower-gets-taller-every-091906912.html"
+],
+"pronunciar": {
+"Eiffel": "Éifel",
+"15": "quince",
+"jersey": "jersei"
+},
+"escenas": [
+[
+"¡La Torre Eiffel crece en verano!",
+"Y no es broma."
+],
+[
+"Está hecha de hierro,",
+"y el hierro se estira con el calor."
+],
+[
+"¿Cuánto? Unos dicen que milímetros,",
+"y otros, que hasta 15 centímetros."
+],
+[
+"Además, se inclina un poquito",
+"para apartarse del Sol."
+],
+[
+"Porque el lado que se calienta",
+"se estira más que el otro."
+],
+[
+"Y en invierno vuelve a encoger.",
+"Como un jersey en la lavadora."
+]
+],
+"sfx": [
+{
+"escena": 0,
+"palabra": "Torre",
+"tipo": "pop",
+"tono": 400
+},
+{
+"escena": 0,
+"palabra": "crece",
+"tipo": "subida"
+},
+{
+"escena": 0,
+"palabra": "broma",
+"tipo": "ding"
+},
+{
+"escena": 1,
+"palabra": "hierro",
+"tipo": "golpe"
+},
+{
+"escena": 1,
+"palabra": "estira",
+"tipo": "subida"
+},
+{
+"escena": 2,
+"palabra": "milímetros",
+"tipo": "pop",
+"tono": 640
+},
+{
+"escena": 2,
+"palabra": "centímetros",
+"tipo": "ding"
+},
+{
+"escena": 3,
+"palabra": "inclina",
+"tipo": "aire"
+},
+{
+"escena": 3,
+"palabra": "Sol",
+"tipo": "pop",
+"tono": 460
+},
+{
+"escena": 4,
+"palabra": "calienta",
+"tipo": "pop",
+"tono": 520
+},
+{
+"escena": 4,
+"palabra": "estira",
+"tipo": "subida"
+},
+{
+"escena": 5,
+"palabra": "encoger",
+"tipo": "aire"
+},
+{
+"escena": 5,
+"palabra": "jersey",
+"tipo": "ding"
+}
+]
+}

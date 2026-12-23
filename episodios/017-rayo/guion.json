@@ -1,0 +1,105 @@
+{
+"titulo": "Un rayo calienta más que la superficie del Sol ⚡",
+"descripcion": "Unas cinco veces más, pero solo un instante. ¿Te lo imaginabas? #curiosidades #ciencia #sabiasque",
+"tags": [
+"curiosidades",
+"rayo",
+"trueno",
+"ciencia",
+"sabias que"
+],
+"fuentes": [
+"https://www.weather.gov/safety/lightning-temperature",
+"https://scijinks.gov/lightning/",
+"https://www.sciencefocus.com/planet-earth/why-lightning-is-so-powerful"
+],
+"pronunciar": {
+"30.000": "treinta mil"
+},
+"escenas": [
+[
+"¡Un rayo calienta el aire",
+"más que la superficie del Sol!"
+],
+[
+"Llega a unos 30.000 grados:",
+"cinco veces más."
+],
+[
+"Y eso que es finísimo:",
+"mide solo unos centímetros de grosor."
+],
+[
+"El aire se calienta tan rápido",
+"que se expande de golpe."
+],
+[
+"¿Y sabes qué es ese golpe?",
+"¡El trueno!"
+],
+[
+"Menos mal que dura un suspiro.",
+"El Sol, en cambio, no se apaga nunca... de momento."
+]
+],
+"sfx": [
+{
+"escena": 0,
+"palabra": "rayo",
+"tipo": "golpe"
+},
+{
+"escena": 0,
+"palabra": "Sol",
+"tipo": "ding"
+},
+{
+"escena": 1,
+"palabra": "Llega",
+"tipo": "subida"
+},
+{
+"escena": 1,
+"palabra": "cinco",
+"tipo": "pop",
+"tono": 520
+},
+{
+"escena": 2,
+"palabra": "finísimo",
+"tipo": "pop",
+"tono": 640
+},
+{
+"escena": 3,
+"palabra": "calienta",
+"tipo": "subida"
+},
+{
+"escena": 3,
+"palabra": "golpe",
+"tipo": "golpe"
+},
+{
+"escena": 4,
+"palabra": "trueno",
+"tipo": "golpe"
+},
+{
+"escena": 5,
+"palabra": "suspiro",
+"tipo": "aire"
+},
+{
+"escena": 5,
+"palabra": "Sol",
+"tipo": "pop",
+"tono": 420
+},
+{
+"escena": 5,
+"palabra": "momento",
+"tipo": "ding"
+}
+]
+}

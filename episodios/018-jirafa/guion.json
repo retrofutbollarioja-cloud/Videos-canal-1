@@ -1,0 +1,113 @@
+{
+"titulo": "La jirafa tiene los mismos huesos en el cuello que tú 🦒",
+"descripcion": "Siete, igual que tú y que casi todos los mamíferos. ¿Cuántos creías que tenía? #curiosidades #animales #sabiasque",
+"tags": [
+"curiosidades",
+"jirafa",
+"animales",
+"naturaleza",
+"sabias que"
+],
+"fuentes": [
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC4785981",
+"https://vanat.ahc.umn.edu/museum/pages/GiraffeCerVert1a.html",
+"https://animals.howstuffworks.com/mammals/giraffe-neck.htm"
+],
+"pronunciar": {
+"7": "siete",
+"25": "veinticinco"
+},
+"escenas": [
+[
+"¡La jirafa tiene en el cuello",
+"los mismos huesos que tú!"
+],
+[
+"Tú tienes 7.",
+"Ella también tiene 7."
+],
+[
+"El truco está en el tamaño:",
+"cada uno puede medir unos 25 centímetros."
+],
+[
+"Casi todos los mamíferos tienen 7:",
+"el ratón, el perro y hasta la ballena."
+],
+[
+"O sea, que no le pusieron más piezas...",
+"le pusieron piezas más largas."
+],
+[
+"Imagínate la bufanda que necesita."
+]
+],
+"sfx": [
+{
+"escena": 0,
+"palabra": "jirafa",
+"tipo": "pop",
+"tono": 400
+},
+{
+"escena": 0,
+"palabra": "tú",
+"tipo": "ding"
+},
+{
+"escena": 1,
+"palabra": "Tú",
+"tipo": "pop",
+"tono": 500
+},
+{
+"escena": 1,
+"palabra": "Ella",
+"tipo": "pop",
+"tono": 600
+},
+{
+"escena": 2,
+"palabra": "tamaño",
+"tipo": "subida"
+},
+{
+"escena": 2,
+"palabra": "centímetros",
+"tipo": "golpe"
+},
+{
+"escena": 3,
+"palabra": "ratón",
+"tipo": "pop",
+"tono": 700
+},
+{
+"escena": 3,
+"palabra": "perro",
+"tipo": "pop",
+"tono": 500
+},
+{
+"escena": 3,
+"palabra": "ballena",
+"tipo": "golpe"
+},
+{
+"escena": 4,
+"palabra": "piezas",
+"tipo": "pop",
+"tono": 460
+},
+{
+"escena": 4,
+"palabra": "largas",
+"tipo": "subida"
+},
+{
+"escena": 5,
+"palabra": "bufanda",
+"tipo": "ding"
+}
+]
+}

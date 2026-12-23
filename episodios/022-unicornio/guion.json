@@ -1,0 +1,112 @@
+{
+"titulo": "El animal nacional de Escocia es el unicornio 🦄",
+"descripcion": "Un animal que ni siquiera existe. ¿Cuál pondrías tú? #curiosidades #escocia #sabiasque",
+"tags": [
+"curiosidades",
+"unicornio",
+"escocia",
+"historia",
+"sabias que"
+],
+"fuentes": [
+"https://nts.org.uk/stories/the-unicorn-scotlands-national-animal",
+"https://rct.uk/resources/unicorns",
+"https://www.visitscotland.com/inspiration/culture/national-animal-unicorn"
+],
+"pronunciar": {},
+"escenas": [
+[
+"¡El animal nacional de Escocia",
+"es el unicornio!"
+],
+[
+"Sí, un animal que no existe.",
+"Y va en serio."
+],
+[
+"Lleva siglos en el escudo de sus reyes."
+],
+[
+"Y aparece atado con una cadena de oro."
+],
+[
+"Porque decían que era tan salvaje",
+"que solo un rey podía dominarlo."
+],
+[
+"Otros países tienen un oso o un águila.",
+"Ellos fueron a lo grande."
+]
+],
+"sfx": [
+{
+"escena": 0,
+"palabra": "animal",
+"tipo": "pop",
+"tono": 420
+},
+{
+"escena": 0,
+"palabra": "unicornio",
+"tipo": "ding"
+},
+{
+"escena": 1,
+"palabra": "existe",
+"tipo": "golpe"
+},
+{
+"escena": 1,
+"palabra": "serio",
+"tipo": "pop",
+"tono": 480
+},
+{
+"escena": 2,
+"palabra": "siglos",
+"tipo": "aire"
+},
+{
+"escena": 2,
+"palabra": "escudo",
+"tipo": "ding"
+},
+{
+"escena": 3,
+"palabra": "cadena",
+"tipo": "golpe"
+},
+{
+"escena": 3,
+"palabra": "oro",
+"tipo": "ding"
+},
+{
+"escena": 4,
+"palabra": "salvaje",
+"tipo": "golpe"
+},
+{
+"escena": 4,
+"palabra": "rey",
+"tipo": "ding"
+},
+{
+"escena": 5,
+"palabra": "oso",
+"tipo": "pop",
+"tono": 380
+},
+{
+"escena": 5,
+"palabra": "águila",
+"tipo": "pop",
+"tono": 640
+},
+{
+"escena": 5,
+"palabra": "grande",
+"tipo": "subida"
+}
+]
+}

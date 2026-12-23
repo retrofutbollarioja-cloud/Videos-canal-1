@@ -1,0 +1,120 @@
+{
+"titulo": "La pizza hawaiana no es de Hawái 🍕",
+"descripcion": "Es de Canadá, y el nombre salió de una lata. ¿Piña sí o piña no? #curiosidades #pizza #sabiasque",
+"tags": [
+"curiosidades",
+"pizza",
+"piña",
+"comida",
+"sabias que"
+],
+"fuentes": [
+"https://thecanadianencyclopedia.ca/en/article/hawaiian-pizza",
+"https://www.canadashistory.ca/explore/arts-culture-society/profane-pizza",
+"https://atlasobscura.com/articles/hawaiian-pizza-origin"
+],
+"pronunciar": {
+"1962": "mil novecientos sesenta y dos",
+"pizza": "pitsa",
+"Hawái": "Jauái",
+"hawaiana": "jauaiana"
+},
+"escenas": [
+[
+"¡La pizza hawaiana no es de Hawái!",
+"Es de Canadá."
+],
+[
+"Se le atribuye a un cocinero griego",
+"que tenía allí un restaurante."
+],
+[
+"Era 1962. Abrió una lata de piña",
+"y la echó encima, por probar."
+],
+[
+"¿Y el nombre?",
+"Lo sacó de la marca de la lata."
+],
+[
+"Al principio, los clientes",
+"pensaban que estaba loco."
+],
+[
+"Más de 60 años después,",
+"todavía seguimos discutiendo."
+]
+],
+"sfx": [
+{
+"escena": 0,
+"palabra": "pizza",
+"tipo": "pop",
+"tono": 420
+},
+{
+"escena": 0,
+"palabra": "Hawái",
+"tipo": "golpe"
+},
+{
+"escena": 0,
+"palabra": "Canadá",
+"tipo": "ding"
+},
+{
+"escena": 1,
+"palabra": "cocinero",
+"tipo": "pop",
+"tono": 460
+},
+{
+"escena": 1,
+"palabra": "restaurante",
+"tipo": "ding"
+},
+{
+"escena": 2,
+"palabra": "lata",
+"tipo": "pop",
+"tono": 620
+},
+{
+"escena": 2,
+"palabra": "encima",
+"tipo": "golpe"
+},
+{
+"escena": 3,
+"palabra": "nombre",
+"tipo": "pop",
+"tono": 500
+},
+{
+"escena": 3,
+"palabra": "lata",
+"tipo": "ding"
+},
+{
+"escena": 4,
+"palabra": "clientes",
+"tipo": "pop",
+"tono": 440
+},
+{
+"escena": 4,
+"palabra": "loco",
+"tipo": "golpe"
+},
+{
+"escena": 5,
+"palabra": "después",
+"tipo": "aire"
+},
+{
+"escena": 5,
+"palabra": "discutiendo",
+"tipo": "golpe"
+}
+]
+}

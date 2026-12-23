@@ -1,7 +1,7 @@
 # Ideas
 
 ## Aprobadas por Illan (22-12-2026): hacerlas en este orden y borrar cada una al usarla
-(Las 12 están hechas el 22-12-2026. No queda ninguna aprobada.)
+(Las 12 del 22-12-2026 y las 10 del 23-12-2026 están hechas. No queda ninguna aprobada.)
 
 (Comprobar siempre el dato. Si no se sostiene, pasar a la siguiente y decírselo a Illan. Al toro: contar solo el dato de la vista, sin escenas de violencia ni opinar sobre la tauromaquia.)
 

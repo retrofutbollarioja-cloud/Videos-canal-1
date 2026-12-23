@@ -1,0 +1,110 @@
+{
+"titulo": "El color naranja se llama así por la fruta 🍊",
+"descripcion": "Primero fue la fruta y después el color. ¿Lo habías pensado? #curiosidades #colores #sabiasque",
+"tags": [
+"curiosidades",
+"naranja",
+"colores",
+"palabras",
+"sabias que"
+],
+"fuentes": [
+"https://www.merriam-webster.com/wordplay/did-orange-the-fruit-or-the-color-come-first",
+"https://atlasobscura.com/articles/orange-fruit-color-origin",
+"https://lithub.com/color-or-fruit-on-the-unlikely-etymology-of-orange/"
+],
+"pronunciar": {},
+"escenas": [
+[
+"¿Qué fue antes, la naranja",
+"o el color naranja?"
+],
+[
+"¡La fruta!",
+"El color se llama así por ella."
+],
+[
+"La palabra viene de la India,",
+"y viajó hasta aquí con los árabes."
+],
+[
+"¿Y antes cómo lo llamaban?",
+"En inglés antiguo decían amarillo rojo."
+],
+[
+"Por eso a los pelirrojos",
+"se les llama rojos, y no naranjas."
+],
+[
+"Menos mal que no llegó antes la zanahoria."
+]
+],
+"sfx": [
+{
+"escena": 0,
+"palabra": "naranja",
+"tipo": "pop",
+"tono": 420
+},
+{
+"escena": 0,
+"palabra": "color",
+"tipo": "pop",
+"tono": 560
+},
+{
+"escena": 1,
+"palabra": "fruta",
+"tipo": "golpe"
+},
+{
+"escena": 1,
+"palabra": "color",
+"tipo": "ding"
+},
+{
+"escena": 2,
+"palabra": "India",
+"tipo": "ding"
+},
+{
+"escena": 2,
+"palabra": "viajó",
+"tipo": "aire"
+},
+{
+"escena": 3,
+"palabra": "antes",
+"tipo": "pop",
+"tono": 460
+},
+{
+"escena": 3,
+"palabra": "amarillo",
+"tipo": "pop",
+"tono": 560
+},
+{
+"escena": 3,
+"palabra": "rojo",
+"tipo": "pop",
+"tono": 660
+},
+{
+"escena": 4,
+"palabra": "pelirrojos",
+"tipo": "pop",
+"tono": 440
+},
+{
+"escena": 4,
+"palabra": "naranjas",
+"tipo": "golpe"
+},
+{
+"escena": 5,
+"palabra": "zanahoria",
+"tipo": "ding"
+}
+]
+}

@@ -25,5 +25,7 @@ Canal de YouTube Shorts en español de España. Dos tipos de tema: **datos curio
 ## Publicar
 - El mp4 se sube a este repositorio y su enlace es `https://raw.githubusercontent.com/retrofutbollarioja-cloud/Videos-canal-1/main/videos/NNN-nombre.mp4`.
 - Metricool: marca 9121379, red youtube, tipo short, público, `madeForKids` false, `isAiGeneratedContent` false (son dibujos, no parece real), categoría EDUCATION. Título de menos de 70 letras con un emoji. Descripción de una o dos frases, una pregunta y 3 hashtags.
-- Illan canceló la tarea de 2 al día (22-12-2026). Publicar solo cuando lo pida. Plan gratis de Metricool: 20 publicaciones al mes.
+- Desde el 23-12-2026 Illan quiere que se publiquen solos 2 vídeos al día en YouTube e Instagram, a las mejores horas, solo de ideas que él haya aprobado; se le envían antes para que los vea.
+- Buffer (organización "My organization") es la vía principal: 10 publicaciones en cola por canal y solo 1 al día en YouTube. Metricool gratis: 20 publicaciones al mes contando cada red por separado; se usa para el segundo de YouTube.
+- Horas: YouTube 16:00 (Buffer) y 10:00 (Metricool); Instagram 10:00 y 18:00 (Buffer). Antes de programar, mirar lo que hay en los dos para no repetir.
 - Apuntar cada vídeo en `registro.md`.

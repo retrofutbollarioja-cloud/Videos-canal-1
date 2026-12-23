@@ -1,0 +1,108 @@
+{
+"titulo": "La Muralla China NO se ve desde la Luna 🌕",
+"descripcion": "Ni siquiera el primer astronauta chino consiguió verla. ¿Tú también te lo creías? #curiosidades #espacio #sabiasque",
+"tags": [
+"curiosidades",
+"muralla china",
+"luna",
+"espacio",
+"sabias que"
+],
+"fuentes": [
+"https://www.nasa.gov/image-article/great-wall",
+"https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/",
+"https://www.universetoday.com/articles/can-you-see-the-great-wall-of-china-from-space"
+],
+"pronunciar": {
+"2003": "dos mil tres",
+"Yang": "Yan",
+"Liwei": "Líu Uéi"
+},
+"escenas": [
+[
+"¡La Muralla China no se ve desde la Luna!",
+"Es un mito."
+],
+[
+"Es larguísima, sí,",
+"pero muy estrecha: solo unos metros de ancho."
+],
+[
+"Y encima tiene casi el mismo color",
+"que las montañas de alrededor."
+],
+[
+"En 2003 subió al espacio",
+"el primer astronauta chino, Yang Liwei."
+],
+[
+"Miró, buscó...",
+"y tampoco la vio."
+],
+[
+"Lo que sí se ve de noche",
+"son las luces de las ciudades."
+]
+],
+"sfx": [
+{
+"escena": 0,
+"palabra": "Muralla",
+"tipo": "pop",
+"tono": 420
+},
+{
+"escena": 0,
+"palabra": "Luna",
+"tipo": "golpe"
+},
+{
+"escena": 0,
+"palabra": "mito",
+"tipo": "ding"
+},
+{
+"escena": 1,
+"palabra": "larguísima",
+"tipo": "subida"
+},
+{
+"escena": 1,
+"palabra": "estrecha",
+"tipo": "pop",
+"tono": 620
+},
+{
+"escena": 2,
+"palabra": "color",
+"tipo": "pop",
+"tono": 480
+},
+{
+"escena": 3,
+"palabra": "subió",
+"tipo": "subida"
+},
+{
+"escena": 3,
+"palabra": "astronauta",
+"tipo": "ding"
+},
+{
+"escena": 4,
+"palabra": "buscó",
+"tipo": "pop",
+"tono": 520
+},
+{
+"escena": 4,
+"palabra": "vio",
+"tipo": "golpe"
+},
+{
+"escena": 5,
+"palabra": "luces",
+"tipo": "ding"
+}
+]
+}

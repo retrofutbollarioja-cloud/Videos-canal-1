@@ -1,0 +1,121 @@
+{
+"titulo": "Los plátanos son un poco radiactivos 🍌",
+"descripcion": "Tranquilo: es poquísimo, y tú también lo eres. ¿Lo sabías? #curiosidades #ciencia #sabiasque",
+"tags": [
+"curiosidades",
+"platano",
+"ciencia",
+"comida",
+"sabias que"
+],
+"fuentes": [
+"https://www.epa.gov/radtown/natural-radioactivity-food",
+"https://en.wikipedia.org/wiki/Banana_equivalent_dose"
+],
+"pronunciar": {
+"100": "cien"
+},
+"escenas": [
+[
+"¡Los plátanos son un poco radiactivos!",
+"Tranquilo, que no brillan."
+],
+[
+"Es por el potasio:",
+"una parte diminuta es radiactiva."
+],
+[
+"¿Es peligroso? No.",
+"La cantidad es ridícula."
+],
+[
+"Tendrías que comerte unos 100 plátanos",
+"para igualar la radiación natural de un solo día."
+],
+[
+"Porque también hay un poquito",
+"en las rocas, en el aire..."
+],
+[
+"¡y en ti!",
+"Tú también llevas potasio dentro."
+]
+],
+"sfx": [
+{
+"escena": 0,
+"palabra": "plátanos",
+"tipo": "pop",
+"tono": 420
+},
+{
+"escena": 0,
+"palabra": "radiactivos",
+"tipo": "ding"
+},
+{
+"escena": 0,
+"palabra": "brillan",
+"tipo": "pop",
+"tono": 560
+},
+{
+"escena": 1,
+"palabra": "potasio",
+"tipo": "ding"
+},
+{
+"escena": 1,
+"palabra": "diminuta",
+"tipo": "pop",
+"tono": 700
+},
+{
+"escena": 2,
+"palabra": "No",
+"tipo": "golpe"
+},
+{
+"escena": 2,
+"palabra": "ridícula",
+"tipo": "pop",
+"tono": 620
+},
+{
+"escena": 3,
+"palabra": "comerte",
+"tipo": "pop",
+"tono": 460
+},
+{
+"escena": 3,
+"palabra": "100",
+"tipo": "subida"
+},
+{
+"escena": 3,
+"palabra": "día",
+"tipo": "ding"
+},
+{
+"escena": 4,
+"palabra": "rocas",
+"tipo": "golpe"
+},
+{
+"escena": 4,
+"palabra": "aire",
+"tipo": "aire"
+},
+{
+"escena": 5,
+"palabra": "ti",
+"tipo": "golpe"
+},
+{
+"escena": 5,
+"palabra": "dentro",
+"tipo": "ding"
+}
+]
+}

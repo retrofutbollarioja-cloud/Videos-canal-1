@@ -1,0 +1,107 @@
+{
+"titulo": "La miel puede durar miles de años 🍯",
+"descripcion": "Se ha encontrado miel conservada en tumbas del antiguo Egipto. ¿Lo sabías? #curiosidades #comida #sabiasque",
+"tags": [
+"curiosidades",
+"miel",
+"abejas",
+"egipto",
+"sabias que"
+],
+"fuentes": [
+"https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690/",
+"https://www.discovermagazine.com/honeys-eternal-shelf-life-explained-42762"
+],
+"pronunciar": {},
+"escenas": [
+[
+"¡La miel puede durar miles de años!"
+],
+[
+"En tumbas del antiguo Egipto",
+"se han encontrado tarros con miel conservada."
+],
+[
+"¿El secreto? Casi no tiene agua,",
+"y sin agua los microbios no sobreviven."
+],
+[
+"Además, es bastante ácida.",
+"Para ellos es una pesadilla."
+],
+[
+"Eso sí, tiene que estar bien cerrada,",
+"porque si coge humedad, se estropea."
+],
+[
+"Así que la miel de tu cocina",
+"podría durar más que tu casa."
+]
+],
+"sfx": [
+{
+"escena": 0,
+"palabra": "miel",
+"tipo": "pop",
+"tono": 420
+},
+{
+"escena": 0,
+"palabra": "miles",
+"tipo": "subida"
+},
+{
+"escena": 1,
+"palabra": "tumbas",
+"tipo": "golpe"
+},
+{
+"escena": 1,
+"palabra": "tarros",
+"tipo": "ding"
+},
+{
+"escena": 2,
+"palabra": "secreto",
+"tipo": "pop",
+"tono": 520
+},
+{
+"escena": 2,
+"palabra": "microbios",
+"tipo": "golpe"
+},
+{
+"escena": 3,
+"palabra": "ácida",
+"tipo": "pop",
+"tono": 640
+},
+{
+"escena": 3,
+"palabra": "pesadilla",
+"tipo": "golpe"
+},
+{
+"escena": 4,
+"palabra": "cerrada",
+"tipo": "golpe"
+},
+{
+"escena": 4,
+"palabra": "humedad",
+"tipo": "aire"
+},
+{
+"escena": 5,
+"palabra": "cocina",
+"tipo": "pop",
+"tono": 460
+},
+{
+"escena": 5,
+"palabra": "casa",
+"tipo": "ding"
+}
+]
+}

@@ -1,0 +1,113 @@
+{
+"titulo": "Los murciélagos no son ciegos 🦇",
+"descripcion": "Ven muy bien con poquísima luz. ¿Quién te había engañado? #curiosidades #animales #sabiasque",
+"tags": [
+"curiosidades",
+"murcielago",
+"animales",
+"naturaleza",
+"sabias que"
+],
+"fuentes": [
+"https://www.usgs.gov/faqs/are-bats-blind",
+"https://www.reconnectwithnature.org/news-events/the-buzz/myth-buster-bats-aren-t-blind"
+],
+"pronunciar": {},
+"escenas": [
+[
+"¡Los murciélagos no son ciegos!",
+"Ven, y bastante bien."
+],
+[
+"Sus ojos son pequeños,",
+"pero funcionan casi a oscuras."
+],
+[
+"Además, muchos tienen un superpoder:",
+"sueltan chillidos que tú no puedes oír."
+],
+[
+"El sonido rebota en las cosas y vuelve.",
+"Así saben dónde está la cena."
+],
+[
+"Y los que comen fruta",
+"tienen unos ojazos enormes."
+],
+[
+"Así que lo de ciego como un murciélago...",
+"te lo han colado."
+]
+],
+"sfx": [
+{
+"escena": 0,
+"palabra": "murciélagos",
+"tipo": "aire"
+},
+{
+"escena": 0,
+"palabra": "ciegos",
+"tipo": "golpe"
+},
+{
+"escena": 0,
+"palabra": "Ven",
+"tipo": "ding"
+},
+{
+"escena": 1,
+"palabra": "pequeños",
+"tipo": "pop",
+"tono": 640
+},
+{
+"escena": 1,
+"palabra": "oscuras",
+"tipo": "aire"
+},
+{
+"escena": 2,
+"palabra": "superpoder",
+"tipo": "ding"
+},
+{
+"escena": 2,
+"palabra": "chillidos",
+"tipo": "subida"
+},
+{
+"escena": 3,
+"palabra": "rebota",
+"tipo": "pop",
+"tono": 560
+},
+{
+"escena": 3,
+"palabra": "cena",
+"tipo": "golpe"
+},
+{
+"escena": 4,
+"palabra": "fruta",
+"tipo": "pop",
+"tono": 480
+},
+{
+"escena": 4,
+"palabra": "ojazos",
+"tipo": "ding"
+},
+{
+"escena": 5,
+"palabra": "ciego",
+"tipo": "pop",
+"tono": 400
+},
+{
+"escena": 5,
+"palabra": "colado",
+"tipo": "golpe"
+}
+]
+}
