@@ -28,15 +28,16 @@ Illan ha dejado en manos de Claude elegir los temas y las horas, y publicar sin 
 - El mp4 se sube a este repositorio (rama main) y su enlace es `https://raw.githubusercontent.com/retrofutbollarioja-cloud/Videos-canal-1/main/videos/NNN-nombre.mp4`.
 - Cada día lleva una pareja de vídeos A y B (hora de Madrid):
   - A: YouTube 10:00 por **Zernio** · Instagram 10:00 por **Buffer**
-  - B: YouTube 16:00 por **Buffer** · Instagram 18:00 por **Buffer**
+  - B: YouTube 16:00 por **Zernio** · Instagram 18:00 por **Buffer**
   - (El 25-12 el orden de Instagram va cambiado; da igual, son los mismos dos.)
 - Título de menos de 70 letras con un emoji. Descripción de una frase, una pregunta y 3 hashtags. En Instagram: título, línea en blanco, descripción, línea en blanco, hashtags.
 - Siempre: público, no para niños, marcado como hecho con IA, categoría 27 (Education).
 
 ### Buffer
-Organización `6b2c40ef1053966a7fc4f89c`. YouTube `6b2c415401be4a856cd061f1`, Instagram `6b2c414301be4a856cd0615e`. Gratis: 10 programados por canal y 1 al día en YouTube.
+Organización `6b2c40ef1053966a7fc4f89c`. YouTube `6b2c415401be4a856cd061f1`, Instagram `6b2c414301be4a856cd0615e`. Gratis: 10 programados por canal (justo 5 días de Instagram) y 1 al día en YouTube.
+**YouTube, siempre por Zernio (los dos):** el 24-12 Buffer rechazó el segundo del día por su límite diario, seguramente porque también cuenta el subido por Zernio. Los de YouTube que quedan en Buffer (borradores y el error del toro) son copias viejas: no publicarlos.
 `upload_asset` con la url, y `create_post` con mode customScheduled, dueAt con zona, schedulingType automatic, assets [{video:{id}}] y metadata:
-- youtube: {type:"short", title, categoryId:"27", privacy:"public", madeForKids:false, isAiGenerated:true}
+- youtube (solo de reserva): {type:"short", title, categoryId:"27", privacy:"public", madeForKids:false, isAiGenerated:true}
 - instagram: {type:"reel", shouldShareToFeed:true, isAiGenerated:true}
 
 ### Zernio
