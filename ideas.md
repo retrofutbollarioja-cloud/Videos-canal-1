@@ -1,12 +1,21 @@
 # Ideas
 
-## Aprobadas por Illan (22-12-2026): hacerlas en este orden y borrar cada una al usarla
-(Las 12 del 22-12-2026 y las 10 del 23-12-2026 están hechas. No queda ninguna aprobada.)
+## Disponibles (elige Claude; borrar cada una al usarla)
+- Napoleón no era bajito
+- Tu lengua no tiene zonas para cada sabor
+- Los camaleones no cambian de color sobre todo para camuflarse
+- El kétchup se vendió como medicina (contarlo como historia, sin consejo de salud)
+- En Saturno podrían llover diamantes (decir "podrían": es una hipótesis)
+- Los koalas tienen huellas dactilares como las tuyas
+- La Universidad de Oxford es más antigua que el Imperio azteca
+- Los pingüinos regalan piedras para ligar
+- La zanahoria antes era morada (el origen de la naranja se discute: decirlo)
+- Los caracoles pueden dormir hasta tres años
 
-(Comprobar siempre el dato. Si no se sostiene, pasar a la siguiente y decírselo a Illan. Al toro: contar solo el dato de la vista, sin escenas de violencia ni opinar sobre la tauromaquia.)
+(Comprobar siempre el dato. Si no se sostiene, descartarlo y pasar a otro.)
 
 ## Descartadas por Illan: NO hacer
-Caja negra naranja · vikingos sin cuernos · avestruz · memoria de los peces · corcho · anacardo · perlas · plátano y fresa como bayas
+Tiburones · caja negra naranja · vikingos sin cuernos · avestruz · memoria de los peces · corcho · anacardo · perlas · plátano y fresa como bayas
 
-## Propuestas sin aprobar
-(Cuando queden 4 o menos aprobadas, apuntar aquí 10 ideas nuevas del mismo estilo y enviárselas numeradas a Illan para que elija.)
+## Aparte
+La serie 3D de muñecos va por otro lado: esos vídeos se le mandan solo a él, no se publican sin que lo diga.
