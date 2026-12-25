@@ -6,7 +6,6 @@
 - Los camaleones no cambian de color sobre todo para camuflarse
 - El kétchup se vendió como medicina (contarlo como historia, sin consejo de salud)
 - En Saturno podrían llover diamantes (decir "podrían": es una hipótesis)
-- Los koalas tienen huellas dactilares como las tuyas
 - La Universidad de Oxford es más antigua que el Imperio azteca
 - Los pingüinos regalan piedras para ligar
 - La zanahoria antes era morada (el origen de la naranja se discute: decirlo)
