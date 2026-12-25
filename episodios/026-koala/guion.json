@@ -1,0 +1,35 @@
+{
+"titulo": "Los koalas tienen huellas dactilares como las tuyas 🐨",
+"descripcion": "Se parecen tanto que cuesta distinguirlas hasta con microscopio. ¿Lo sabías? #curiosidades #animales #sabiasque",
+"tags": ["curiosidades", "koala", "animales", "huellas dactilares", "sabias que"],
+"fuentes": [
+"https://digital.library.adelaide.edu.au/dspace/handle/2440/5433",
+"https://www.pbs.org/wgbh/nova/article/koala-fingerprints",
+"https://www.snopes.com/fact-check/koala-fingerprints-crime-scene/"
+],
+"pronunciar": {"70": "setenta", "wombat": "guómbat", "koalas": "coo-alas"},
+"escenas": [
+["¡Los koalas tienen huellas dactilares", "casi iguales que las tuyas!"],
+["Cuesta distinguirlas", "hasta con un microscopio."],
+["Y eso que no somos familia cercana:", "nos separamos hace más de 70 millones de años."],
+["Se cree que les salieron por su cuenta,", "para agarrarse a las ramas y a las hojas."],
+["¿Y sus primos, el wombat y el canguro?", "Ellos no tienen."],
+["Así que, si falta una galleta...", "igual no has sido tú."]
+],
+"sfx": [
+{"escena":0,"palabra":"koalas","tipo":"pop","tono":420},
+{"escena":0,"palabra":"huellas","tipo":"ding"},
+{"escena":0,"palabra":"tuyas","tipo":"golpe"},
+{"escena":1,"palabra":"distinguirlas","tipo":"pop","tono":520},
+{"escena":1,"palabra":"microscopio","tipo":"ding"},
+{"escena":2,"palabra":"separamos","tipo":"golpe"},
+{"escena":2,"palabra":"70","tipo":"subida"},
+{"escena":3,"palabra":"ramas","tipo":"pop","tono":460},
+{"escena":3,"palabra":"hojas","tipo":"pop","tono":680},
+{"escena":4,"palabra":"wombat","tipo":"pop","tono":400},
+{"escena":4,"palabra":"canguro","tipo":"pop","tono":600},
+{"escena":4,"palabra":"no","tipo":"golpe"},
+{"escena":5,"palabra":"galleta","tipo":"pop","tono":500},
+{"escena":5,"palabra":"tú","tipo":"ding"}
+]
+}
