@@ -15,7 +15,7 @@
 | 011 | El cruasán no nació en Francia | 2026-12-22 23:48 |
 | 012 | Los flamencos nacen grises | 2026-12-23 en las dos redes |
 | 013 | Al toro le da igual el rojo | 24-12: Instagram 10:00 · YouTube 19:39 por Zernio (https://www.youtube.com/watch?v=wR7IaKN64_o). El de Buffer de las 16:00 dio error por límite diario: no reintentarlo |
-| 014 | El cacahuete crece bajo tierra | 26-12: YouTube 16:00 · Instagram 18:00 |
+| 014 | El cacahuete crece bajo tierra | 26-12: publicado. YouTube 16:00 · Instagram 18:00 |
 | 015 | Las nutrias se dan la mano al dormir | 25-12: publicado. YouTube 16:00 · Instagram 10:00 |
 | 016 | La Muralla China no se ve desde la Luna | 27-12 (B) |
 | 017 | Un rayo calienta más que la superficie del Sol | 28-12 (B) |
@@ -26,7 +26,9 @@
 | 022 | El animal nacional de Escocia es el unicornio | 27-12 (A) |
 | 023 | El color naranja se llama así por la fruta | 24-12: YouTube 10:48 · Instagram 18:00 |
 | 024 | La miel puede durar miles de años | 25-12: publicado. YouTube 10:00 · Instagram 18:00 |
-| 025 | Los plátanos son un poco radiactivos | 26-12 (A) |
+| 025 | Los plátanos son un poco radiactivos | 26-12: publicado en las dos redes a las 10:00 |
 | 026 | Los koalas tienen huellas dactilares como las tuyas | 30-12 (A). Programado en las dos redes (Zernio 6b2eba295d1d84e7038267aa · Buffer 6b2eba2f1190b2fe84b39f45) |
+| 027 | La lengua no tiene zonas para cada sabor | 31-12 (A). Programado en las dos redes (Zernio 6b300bb81ac0689b04782387 · Buffer 6b300bc608ffecf39e95f80f) |
+| 028 | Oxford es más antigua que el Imperio azteca | 31-12 (B). Programado en las dos redes (Zernio 6b300bb959089fd933d8caa3 · Buffer 6b300bc7b240e18b87110eec) |
 
-Al 25-12 por la noche: del 26 al 30-12 completos en las dos redes. Lo siguiente es el 31-12 (A y B, los dos nuevos).
+Al 26-12 por la noche: del 27 al 31-12 completos en las dos redes. Lo siguiente es el 1-1-2027 (A y B, los dos nuevos).
