@@ -1,0 +1,33 @@
+{
+"titulo": "Oxford es más antigua que el Imperio azteca 🎓",
+"descripcion": "Allí ya se daban clases más de 200 años antes de que se fundara Tenochtitlan. ¿Te lo esperabas? #curiosidades #historia #sabiasque",
+"tags": ["curiosidades", "historia", "oxford", "aztecas", "sabias que"],
+"fuentes": [
+"https://www.smithsonianmag.com/smart-news/university-oxford-older-than-aztec-empire-other-facts-will-change-your-perspective-history-1529607/",
+"https://muyinteresante.okdiario.com/historia/oxford-mas-antigua-que-el-imperio-azteca.html",
+"https://factmyth.com/factoids/oxford-university-is-older-than-aztec-civilization"
+],
+"pronunciar": {"1096": "mil noventa y seis", "1325": "mil trescientos veinticinco", "200": "doscientos", "Oxford": "Óxford", "Tenochtitlan": "Tenochtitlán"},
+"escenas": [
+["¡La Universidad de Oxford es más antigua", "que el Imperio azteca!"],
+["En el año 1096", "ya se daban clases en Oxford."],
+["Tenochtitlan, la capital azteca,", "se fundó en 1325."],
+["¡Más de 200 años después!", "Y el imperio llegó un siglo más tarde."],
+["Cuando los aztecas levantaban sus templos,", "en Oxford ya había estudiantes con sueño."],
+["¿Y el alumno más antiguo?", "Este... que sigue sin aprobar."]
+],
+"sfx": [
+{"escena":0,"palabra":"Oxford","tipo":"golpe"},
+{"escena":0,"palabra":"azteca","tipo":"golpe"},
+{"escena":1,"palabra":"1096","tipo":"ding"},
+{"escena":1,"palabra":"clases","tipo":"pop","tono":520},
+{"escena":2,"palabra":"capital","tipo":"pop","tono":440},
+{"escena":2,"palabra":"1325","tipo":"ding"},
+{"escena":3,"palabra":"200","tipo":"subida"},
+{"escena":3,"palabra":"imperio","tipo":"golpe"},
+{"escena":4,"palabra":"templos","tipo":"pop","tono":420},
+{"escena":4,"palabra":"sueño","tipo":"pop","tono":300},
+{"escena":5,"palabra":"este","tipo":"pop","tono":560},
+{"escena":5,"palabra":"aprobar","tipo":"golpe"}
+]
+}

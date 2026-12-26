@@ -1,0 +1,33 @@
+{
+"titulo": "El mapa de los sabores de la lengua es mentira 👅",
+"descripcion": "Toda la lengua que tiene papilas nota todos los sabores. ¿A ti también te lo enseñaron en el cole? #curiosidades #ciencia #sabiasque",
+"tags": ["curiosidades", "lengua", "sabores", "ciencia", "sabias que"],
+"fuentes": [
+"https://www.smithsonianmag.com/science-nature/neat-and-tidy-map-tastes-tongue-you-learned-school-all-wrong-180963407/",
+"https://www.brainfacts.org/thinking-sensing-and-behaving/taste/2018/do-different-parts-of-the-tongue-taste-different-things-010319",
+"https://www.mcgill.ca/oss/article/student-contributors-history/tongue-map-trap-0"
+],
+"pronunciar": {"1901": "mil novecientos uno"},
+"escenas": [
+["¡El mapa de los sabores de la lengua", "es mentira!"],
+["No hay una zona para lo dulce", "y otra para lo amargo."],
+["Cualquier parte con papilas gustativas", "nota todos los sabores."],
+["El lío viene de un gráfico de 1901", "que luego se entendió mal."],
+["Y hay más:", "también saboreas con el paladar y la garganta."],
+["Así que ponte el helado donde quieras...", "¡menos en la nariz!"]
+],
+"sfx": [
+{"escena":0,"palabra":"mapa","tipo":"pop","tono":450},
+{"escena":0,"palabra":"mentira","tipo":"golpe"},
+{"escena":1,"palabra":"dulce","tipo":"pop","tono":620},
+{"escena":1,"palabra":"amargo","tipo":"pop","tono":380},
+{"escena":2,"palabra":"papilas","tipo":"pop","tono":520},
+{"escena":2,"palabra":"todos","tipo":"subida"},
+{"escena":3,"palabra":"gráfico","tipo":"pop","tono":480},
+{"escena":3,"palabra":"mal","tipo":"golpe"},
+{"escena":4,"palabra":"paladar","tipo":"ding"},
+{"escena":4,"palabra":"garganta","tipo":"pop","tono":420},
+{"escena":5,"palabra":"helado","tipo":"pop","tono":560},
+{"escena":5,"palabra":"nariz","tipo":"golpe"}
+]
+}
