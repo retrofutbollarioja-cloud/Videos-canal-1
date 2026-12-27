@@ -1,0 +1,34 @@
+{
+"titulo": "Hay pingüinos que regalan piedras a su pareja 🐧",
+"descripcion": "No son de adorno: con ellas hacen el nido. Y si faltan, se las quitan al vecino. ¿Lo sabías? #curiosidades #animales #sabiasque",
+"tags": ["curiosidades", "pinguinos", "animales", "antartida", "sabias que"],
+"fuentes": [
+"https://www.discoverwildlife.com/animal-facts/birds/why-do-penguins-give-stones-to-each-other",
+"https://www.snopes.com/penguin-pebble-proposal/",
+"https://africacheck.org/fact-checks/fbchecks/penguins-use-pebbles-build-nests-they-dont-search-beach-perfect-pebble-present"
+],
+"pronunciar": {"1700": "mil setecientas"},
+"escenas": [
+["¡Hay pingüinos que le regalan", "piedras a su pareja!"],
+["No son de adorno:", "con ellas construyen el nido,", "porque allí no hay ramitas."],
+["Así los huevos no se mojan", "cuando la nieve se derrite."],
+["En un solo nido", "contaron ¡1700 piedras!"],
+["¿Y si les faltan?", "Se las roban al vecino."],
+["Así que si te regalan una piedra...", "¡mira de dónde ha salido!"]
+],
+"sfx": [
+{"escena":0,"palabra":"regalan","tipo":"pop","tono":520},
+{"escena":0,"palabra":"piedras","tipo":"ding"},
+{"escena":1,"palabra":"adorno","tipo":"golpe"},
+{"escena":1,"palabra":"construyen","tipo":"subida"},
+{"escena":1,"palabra":"ramitas","tipo":"pop","tono":440},
+{"escena":2,"palabra":"huevos","tipo":"pop","tono":600},
+{"escena":2,"palabra":"derrite","tipo":"aire"},
+{"escena":3,"palabra":"1700","tipo":"subida"},
+{"escena":4,"palabra":"faltan","tipo":"pop","tono":380},
+{"escena":4,"palabra":"roban","tipo":"aire"},
+{"escena":4,"palabra":"vecino","tipo":"golpe"},
+{"escena":5,"palabra":"piedra","tipo":"pop","tono":560},
+{"escena":5,"palabra":"salido","tipo":"golpe"}
+]
+}

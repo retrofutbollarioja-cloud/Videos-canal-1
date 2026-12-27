@@ -1,0 +1,33 @@
+{
+"titulo": "En Saturno podrían llover diamantes 💎",
+"descripcion": "Es una hipótesis y no todos los científicos la creen. ¿Tú irías con un cubo? #curiosidades #espacio #sabiasque",
+"tags": ["curiosidades", "saturno", "diamantes", "espacio", "sabias que"],
+"fuentes": [
+"https://www.nationalgeographic.com/science/article/131009-diamonds-saturn-jupiter-planet-science-space",
+"https://www.nature.com/articles/nature.2013.13925",
+"https://physicstoday.aip.org/news/saturn-may-experience-diamond-rain"
+],
+"pronunciar": {"1000": "mil"},
+"escenas": [
+["¡En Saturno podrían", "llover diamantes!"],
+["Los rayos de sus tormentas", "convierten el metano en carbonilla."],
+["La carbonilla cae, y la presión", "la aplasta hasta hacerla diamante."],
+["Según unos científicos,", "serían unas 1000 toneladas al año."],
+["Pero es una hipótesis:", "otros creen que la carbonilla", "se disolvería antes."],
+["Nadie ha ido a comprobarlo...", "¡pero yo me llevaría un cubo!"]
+],
+"sfx": [
+{"escena":0,"palabra":"llover","tipo":"aire"},
+{"escena":0,"palabra":"diamantes","tipo":"ding"},
+{"escena":1,"palabra":"rayos","tipo":"golpe"},
+{"escena":1,"palabra":"metano","tipo":"pop","tono":520},
+{"escena":1,"palabra":"carbonilla","tipo":"pop","tono":340},
+{"escena":2,"palabra":"presión","tipo":"golpe"},
+{"escena":2,"palabra":"diamante","tipo":"ding"},
+{"escena":3,"palabra":"1000","tipo":"subida"},
+{"escena":4,"palabra":"hipótesis","tipo":"golpe"},
+{"escena":4,"palabra":"disolvería","tipo":"aire"},
+{"escena":5,"palabra":"Nadie","tipo":"pop","tono":420},
+{"escena":5,"palabra":"cubo","tipo":"ding"}
+]
+}
