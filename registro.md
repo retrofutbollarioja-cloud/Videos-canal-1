@@ -17,18 +17,20 @@
 | 013 | Al toro le da igual el rojo | 24-12: Instagram 10:00 · YouTube 19:39 por Zernio (https://www.youtube.com/watch?v=wR7IaKN64_o). El de Buffer de las 16:00 dio error por límite diario: no reintentarlo |
 | 014 | El cacahuete crece bajo tierra | 26-12: publicado. YouTube 16:00 · Instagram 18:00 |
 | 015 | Las nutrias se dan la mano al dormir | 25-12: publicado. YouTube 16:00 · Instagram 10:00 |
-| 016 | La Muralla China no se ve desde la Luna | 27-12 (B) |
+| 016 | La Muralla China no se ve desde la Luna | 27-12: publicado. YouTube 16:00 · Instagram 18:00 |
 | 017 | Un rayo calienta más que la superficie del Sol | 28-12 (B) |
 | 018 | La jirafa tiene los mismos huesos en el cuello que tú | 29-12 (B). Programado en las dos redes |
 | 019 | La Torre Eiffel crece en verano | 30-12 (B). Programado en las dos redes |
 | 020 | Los murciélagos no son ciegos | 29-12 (A) |
 | 021 | La pizza hawaiana es de Canadá | 28-12 (A) |
-| 022 | El animal nacional de Escocia es el unicornio | 27-12 (A) |
+| 022 | El animal nacional de Escocia es el unicornio | 27-12: publicado en las dos redes a las 10:00 |
 | 023 | El color naranja se llama así por la fruta | 24-12: YouTube 10:48 · Instagram 18:00 |
 | 024 | La miel puede durar miles de años | 25-12: publicado. YouTube 10:00 · Instagram 18:00 |
 | 025 | Los plátanos son un poco radiactivos | 26-12: publicado en las dos redes a las 10:00 |
 | 026 | Los koalas tienen huellas dactilares como las tuyas | 30-12 (A). Programado en las dos redes (Zernio 6b2eba295d1d84e7038267aa · Buffer 6b2eba2f1190b2fe84b39f45) |
 | 027 | La lengua no tiene zonas para cada sabor | 31-12 (A). Programado en las dos redes (Zernio 6b300bb81ac0689b04782387 · Buffer 6b300bc608ffecf39e95f80f) |
 | 028 | Oxford es más antigua que el Imperio azteca | 31-12 (B). Programado en las dos redes (Zernio 6b300bb959089fd933d8caa3 · Buffer 6b300bc7b240e18b87110eec) |
+| 029 | Los pingüinos que regalan piedras a su pareja | 1-1-2027 (A). Programado en las dos redes (Zernio 6b315d7650487443d5e56cdb · Buffer 6b315d83becfa98201953652) |
+| 030 | En Saturno podrían llover diamantes (hipótesis) | 1-1-2027 (B). Programado en las dos redes (Zernio 6b315d7750487443d5e56cde · Buffer 6b315d84ff2c8162da800f60) |
 
-Al 26-12 por la noche: del 27 al 31-12 completos en las dos redes. Lo siguiente es el 1-1-2027 (A y B, los dos nuevos).
+Al 27-12 por la noche: del 28-12 al 1-1-2027 completos en las dos redes. Lo siguiente es el 2-1-2027 (A y B, los dos nuevos).
