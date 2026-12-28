@@ -1,0 +1,162 @@
+{
+ "titulo": "Australia es más ancha que la Luna 🌕",
+ "descripcion": "De punta a punta le gana por unos 500 kilómetros, pero la Luna tiene truco: es una bola. ¿Te lo esperabas? #curiosidades #espacio #sabiasque",
+ "tags": [
+  "curiosidades",
+  "australia",
+  "luna",
+  "espacio",
+  "sabias que"
+ ],
+ "fuentes": [
+  "https://www.snopes.com/fact-check/australia-wider-than-earths-moon/",
+  "https://theconversation.com/how-big-is-the-moon-let-me-compare-118840"
+ ],
+ "pronunciar": {
+  "3476": "tres mil cuatrocientos setenta y seis",
+  "4000": "cuatro mil",
+  "5": "cinco"
+ },
+ "escenas": [
+  [
+   "¡Australia es más ancha",
+   "que la Luna!"
+  ],
+  [
+   "La Luna mide 3476 kilómetros",
+   "de lado a lado."
+  ],
+  [
+   "Y Australia, casi 4000."
+  ],
+  [
+   "Si la pusieras delante,",
+   "¡asomaría por los dos lados!"
+  ],
+  [
+   "Pero la Luna tiene truco:",
+   "es una bola."
+  ],
+  [
+   "Si la pelaras como una naranja,",
+   "en su piel cabrían",
+   "casi 5 Australias."
+  ],
+  [
+   "Así que gana Australia...",
+   "pero solo de perfil."
+  ]
+ ],
+ "sfx": [
+  {
+   "escena": 0,
+   "palabra": "más",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 0,
+   "palabra": "Luna",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 1,
+   "palabra": "3476",
+   "tipo": "subida",
+   "n": 0
+  },
+  {
+   "escena": 1,
+   "palabra": "kilómetros",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 1,
+   "palabra": "lado",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 2,
+   "palabra": "Australia",
+   "tipo": "subida",
+   "n": 0
+  },
+  {
+   "escena": 2,
+   "palabra": "4000",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 3,
+   "palabra": "delante",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 3,
+   "palabra": "asomaría",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 3,
+   "palabra": "dos",
+   "tipo": "pop",
+   "n": 0,
+   "tono": 640
+  },
+  {
+   "escena": 4,
+   "palabra": "truco",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 4,
+   "palabra": "bola",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 5,
+   "palabra": "pelaras",
+   "tipo": "aire",
+   "n": 0
+  },
+  {
+   "escena": 5,
+   "palabra": "cabrían",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 5,
+   "palabra": "casi",
+   "tipo": "pop",
+   "n": 0,
+   "tono": 560
+  },
+  {
+   "escena": 5,
+   "palabra": "5",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 6,
+   "palabra": "gana",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 6,
+   "palabra": "solo",
+   "tipo": "pop",
+   "n": 0
+  }
+ ]
+}

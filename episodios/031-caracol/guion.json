@@ -1,0 +1,158 @@
+{
+ "titulo": "Un caracol durmió 4 años pegado a un cartón 🐌",
+ "descripcion": "Estaba expuesto en el Museo Británico y todos creían que era una concha vacía. ¿Tú cuánto aguantarías durmiendo? #curiosidades #animales #sabiasque",
+ "tags": [
+  "curiosidades",
+  "caracol",
+  "animales",
+  "museo",
+  "sabias que"
+ ],
+ "fuentes": [
+  "https://www.guinnessworldrecords.com/world-records/70685-longest-suspended-animation-molluscs.html",
+  "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_45/May_1894/The_Sleep_of_Mollusks",
+  "https://www.futilitycloset.com/2017/06/17/a-long-sleep/",
+  "https://en.wikipedia.org/wiki/Eremina_desertorum"
+ ],
+ "pronunciar": {
+  "4": "cuatro",
+  "1850": "mil ochocientos cincuenta",
+  "10": "diez",
+  "2": "dos"
+ },
+ "escenas": [
+  [
+   "Este caracol pasó casi 4 años",
+   "pegado a un cartón.",
+   "¡Y estaba vivo!"
+  ],
+  [
+   "Venía del desierto de Egipto,",
+   "y en el Museo Británico",
+   "creían que era una concha vacía."
+  ],
+  [
+   "Hasta que en 1850",
+   "alguien vio una mancha",
+   "en el cartón."
+  ],
+  [
+   "Lo metieron en agua tibia...",
+   "¡y en 10 minutos se movió!"
+  ],
+  [
+   "Solo estaba durmiendo,",
+   "encerrado en su concha",
+   "hasta que llegara el agua."
+  ],
+  [
+   "Y aún vivió 2 años más,",
+   "comiendo hojas de col."
+  ],
+  [
+   "Y tú, ¿con cuántas alarmas",
+   "te despiertas?"
+  ]
+ ],
+ "sfx": [
+  {
+   "escena": 0,
+   "palabra": "pegado",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 0,
+   "palabra": "vivo",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 0,
+   "palabra": "casi",
+   "tipo": "subida",
+   "n": 0
+  },
+  {
+   "escena": 1,
+   "palabra": "creían",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 1,
+   "palabra": "vacía",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 2,
+   "palabra": "1850",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 2,
+   "palabra": "mancha",
+   "tipo": "pop",
+   "n": 0,
+   "tono": 380
+  },
+  {
+   "escena": 3,
+   "palabra": "agua",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 3,
+   "palabra": "movió",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 4,
+   "palabra": "encerrado",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 4,
+   "palabra": "agua",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 5,
+   "palabra": "2",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 5,
+   "palabra": "comiendo",
+   "tipo": "pop",
+   "n": 0,
+   "tono": 350
+  },
+  {
+   "escena": 5,
+   "palabra": "hojas",
+   "tipo": "pop",
+   "n": 0,
+   "tono": 420
+  },
+  {
+   "escena": 6,
+   "palabra": "cuántas",
+   "tipo": "subida",
+   "n": 0
+  },
+  {
+   "escena": 6,
+   "palabra": "alarmas",
+   "tipo": "ding",
+   "n": 0
+  }
+ ]
+}
