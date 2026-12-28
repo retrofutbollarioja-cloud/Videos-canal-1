@@ -50,3 +50,6 @@ Marca 9121379. Gratis: 20 publicaciones al mes contando cada red por separado. S
 
 ### Antes de programar
 Mirar `list_posts` de Buffer y `posts_list` de Zernio y no repetir ningún vídeo en la misma red. Apuntar todo en `registro.md`.
+
+## Qué funciona (se mira los lunes)
+- 28-12-2026: lo más visto en YouTube son los flamencos (5.035), la Muralla y la Luna (4.471), el unicornio (2.481) y las nutrias (2.407), y el vídeo de las 16:00 superó al de las 10:00 los tres días completos (25 al 27); en Instagram gustan más el toro, la miel, la Muralla y el oso polar. Flojos: cruasán y color naranja. Conclusión (aún con pocos datos): animales, espacio y mitos que todos creen; menos origen de palabras y comidas, y el tema más fuerte del día a las 16:00.
