@@ -19,9 +19,9 @@
 | 015 | Las nutrias se dan la mano al dormir | 25-12: publicado. YouTube 16:00 · Instagram 10:00 |
 | 016 | La Muralla China no se ve desde la Luna | 27-12: publicado. YouTube 16:00 · Instagram 18:00 |
 | 017 | Un rayo calienta más que la superficie del Sol | 28-12: publicado. YouTube 16:00 · Instagram 18:00 |
-| 018 | La jirafa tiene los mismos huesos en el cuello que tú | 29-12 (B). Programado en las dos redes |
+| 018 | La jirafa tiene los mismos huesos en el cuello que tú | 29-12: publicado. YouTube 16:00 · Instagram 18:00 |
 | 019 | La Torre Eiffel crece en verano | 30-12 (B). Programado en las dos redes |
-| 020 | Los murciélagos no son ciegos | 29-12 (A) |
+| 020 | Los murciélagos no son ciegos | 29-12: publicado en las dos redes a las 10:00 |
 | 021 | La pizza hawaiana es de Canadá | 28-12: publicado en las dos redes a las 10:00 |
 | 022 | El animal nacional de Escocia es el unicornio | 27-12: publicado en las dos redes a las 10:00 |
 | 023 | El color naranja se llama así por la fruta | 24-12: YouTube 10:48 · Instagram 18:00 |
@@ -34,5 +34,7 @@
 | 030 | En Saturno podrían llover diamantes (hipótesis) | 1-1-2027 (B). Programado en las dos redes (Zernio 6b315d7750487443d5e56cde · Buffer 6b315d84ff2c8162da800f60) |
 | 031 | El caracol que durmió casi 4 años pegado a un cartón | 2-1-2027 (A). Programado en las dos redes (Zernio 6b32af82a3cbe6d3f6c97b09 · Buffer 6b32af92308dc3a0c63addc1) |
 | 032 | Australia es más ancha que la Luna | 2-1-2027 (B). Programado en las dos redes (Zernio 6b32af83cf2efd42711d4b61 · Buffer 6b32af93b3ada339867b3823) |
+| 033 | Cada delfín tiene una especie de nombre: un silbido | 3-1-2027 (A). Programado en las dos redes (Zernio 6b3400a80f76463581d7d6a0 · Buffer 6b3400b72a68e87cc6784f77) |
+| 034 | Más árboles en la Tierra que estrellas en la Vía Láctea (estimación) | 3-1-2027 (B). Programado en las dos redes (Zernio 6b3400a8e44e4602b5995c3b · Buffer 6b3400b883506ddadddf2bd5) |
 
-Al 28-12 por la noche: del 29-12 al 2-1-2027 completos en las dos redes. Lo siguiente es el 3-1-2027 (A y B, los dos nuevos).
+Al 29-12 por la noche: del 30-12 al 3-1-2027 completos en las dos redes. Lo siguiente es el 4-1-2027 (A y B, los dos nuevos).
