@@ -1,0 +1,134 @@
+{
+ "titulo": "Hay más árboles en la Tierra que estrellas en la galaxia 🌳",
+ "descripcion": "Son estimaciones, pero ganan los árboles y por mucho. ¿Lo habrías dicho? #curiosidades #espacio #sabiasque",
+ "tags": [
+  "curiosidades",
+  "arboles",
+  "estrellas",
+  "espacio",
+  "sabias que"
+ ],
+ "fuentes": [
+  "https://environment.yale.edu/news/article/Yale-study-reveals-there-are-3-trillion-trees-on-earth",
+  "https://www.pbs.org/newshour/science/many-trees-earth",
+  "https://doi.org/10.1038/nature14967",
+  "https://asd.gsfc.nasa.gov/blueshift/?p=7791",
+  "https://www.space.com/25959-how-many-stars-are-in-the-milky-way.html"
+ ],
+ "pronunciar": {
+  "100.000": "cien mil",
+  "400.000": "cuatrocientos mil",
+  "3": "tres",
+  "7": "siete",
+  "300": "trescientos"
+ },
+ "escenas": [
+  [
+   "¡Hay más árboles en la Tierra",
+   "que estrellas en la Vía Láctea!"
+  ],
+  [
+   "En nuestra galaxia se calculan",
+   "entre 100.000 y 400.000",
+   "millones de estrellas."
+  ],
+  [
+   "¿Y árboles?",
+   "¡Unos 3 billones!"
+  ],
+  [
+   "Salen, como poco,",
+   "a 7 árboles por estrella."
+  ],
+  [
+   "Nadie los contó uno a uno:",
+   "es una estimación",
+   "con satélites y medidas",
+   "en los bosques."
+  ],
+  [
+   "Te tocan más de 300 a ti.",
+   "¿Dónde los plantarías?"
+  ]
+ ],
+ "sfx": [
+  {
+   "escena": 0,
+   "palabra": "árboles",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 0,
+   "palabra": "estrellas",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 1,
+   "palabra": "100.000",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 1,
+   "palabra": "400.000",
+   "tipo": "subida",
+   "n": 0
+  },
+  {
+   "escena": 2,
+   "palabra": "árboles",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 2,
+   "palabra": "3",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 3,
+   "palabra": "7",
+   "tipo": "subida",
+   "n": 0
+  },
+  {
+   "escena": 3,
+   "palabra": "estrella",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 4,
+   "palabra": "uno",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 4,
+   "palabra": "satélites",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 4,
+   "palabra": "medidas",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 5,
+   "palabra": "300",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 5,
+   "palabra": "plantarías",
+   "tipo": "pop",
+   "n": 0
+  }
+ ]
+}
