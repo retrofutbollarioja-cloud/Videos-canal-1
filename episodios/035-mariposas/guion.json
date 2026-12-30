@@ -1,0 +1,154 @@
+{
+ "titulo": "Las mariposas saborean con las patas 🦋",
+ "descripcion": "Se posan en una hoja y ya saben a qué sabe. ¿Te imaginas comer así? #curiosidades #animales #sabiasque",
+ "tags": [
+  "curiosidades",
+  "mariposas",
+  "animales",
+  "insectos",
+  "sabias que"
+ ],
+ "fuentes": [
+  "https://news.wsu.edu/news/2026/07/23/dr-universe-explains-how-butterflies-taste-with-their-feet/",
+  "https://carleton.ca/biology/cu-faq/do-butterflies-really-taste-through-their-feet/",
+  "https://www.nationalgeographic.com/animals/article/insects-butterflies-anatomy-senses-animals",
+  "https://www.colorado.edu/asmagazine/2023/01/17/common-wood-nymphs-have-sensory-surprises-0"
+ ],
+ "pronunciar": {},
+ "escenas": [
+  [
+   "Las mariposas saborean",
+   "¡con las patas!"
+  ],
+  [
+   "Se posan en una hoja",
+   "y ya notan a qué sabe."
+  ],
+  [
+   "La hembra hasta la golpea",
+   "para sacarle el jugo."
+  ],
+  [
+   "Así sabe si es la planta buena",
+   "para poner sus huevos."
+  ],
+  [
+   "Porque muchas orugas",
+   "son muy tiquismiquis:",
+   "solo comen ciertas plantas."
+  ],
+  [
+   "Y para beber saca otra cosa:",
+   "una trompa enrollada,",
+   "como una pajita."
+  ],
+  [
+   "Imagínate pisar la pizza",
+   "para saber si está rica."
+  ]
+ ],
+ "sfx": [
+  {
+   "escena": 0,
+   "palabra": "saborean",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 0,
+   "palabra": "patas",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 1,
+   "palabra": "hoja",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 1,
+   "palabra": "notan",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 1,
+   "palabra": "sabe",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 2,
+   "palabra": "golpea",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 2,
+   "palabra": "para",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 2,
+   "palabra": "sacarle",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 2,
+   "palabra": "jugo",
+   "tipo": "subida",
+   "n": 0
+  },
+  {
+   "escena": 3,
+   "palabra": "buena",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 3,
+   "palabra": "poner",
+   "tipo": "subida",
+   "n": 0
+  },
+  {
+   "escena": 4,
+   "palabra": "tiquismiquis",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 4,
+   "palabra": "ciertas",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 5,
+   "palabra": "saca",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 5,
+   "palabra": "pajita",
+   "tipo": "subida",
+   "n": 0
+  },
+  {
+   "escena": 6,
+   "palabra": "pizza",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 6,
+   "palabra": "rica",
+   "tipo": "pop",
+   "n": 0
+  }
+ ]
+}

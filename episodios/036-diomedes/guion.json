@@ -1,0 +1,139 @@
+{
+ "titulo": "Rusia y Estados Unidos están a menos de 4 km 🏝️",
+ "descripcion": "Son dos islas vecinas, y en una ya es mañana. ¿En cuál vivirías tú? #curiosidades #geografia #sabiasque",
+ "tags": [
+  "curiosidades",
+  "geografia",
+  "islas",
+  "mapas",
+  "sabias que"
+ ],
+ "fuentes": [
+  "https://science.nasa.gov/earth/earth-observatory/yesterday-and-tomorrow-islands-91638/",
+  "https://www.usgs.gov/media/images/diomede-islands",
+  "https://www.snopes.com/fact-check/russia-alaska-diomedes",
+  "https://en.wikipedia.org/wiki/Diomede_Islands"
+ ],
+ "pronunciar": {
+  "4": "cuatro",
+  "21": "veintiuna"
+ },
+ "escenas": [
+  [
+   "Rusia y Estados Unidos",
+   "están a menos de 4 kilómetros."
+  ],
+  [
+   "Son dos islas vecinas:",
+   "la grande es rusa",
+   "y la pequeña, estadounidense."
+  ],
+  [
+   "Entre ellas pasa la línea",
+   "que cambia la fecha."
+  ],
+  [
+   "Así que en una todavía es hoy...",
+   "¡y en la otra ya es mañana!"
+  ],
+  [
+   "En invierno",
+   "se llevan 21 horas."
+  ],
+  [
+   "Y si hace mucho frío,",
+   "el mar se congela entre las dos.",
+   "Pero cruzar está prohibido."
+  ],
+  [
+   "O sea, que miras por la ventana...",
+   "¡y ves el futuro!"
+  ]
+ ],
+ "sfx": [
+  {
+   "escena": 0,
+   "palabra": "Estados",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 0,
+   "palabra": "menos",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 0,
+   "palabra": "4",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 1,
+   "palabra": "grande",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 1,
+   "palabra": "pequeña",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 2,
+   "palabra": "línea",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 2,
+   "palabra": "fecha",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 3,
+   "palabra": "una",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 3,
+   "palabra": "mañana",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 4,
+   "palabra": "llevan",
+   "tipo": "subida",
+   "n": 0
+  },
+  {
+   "escena": 5,
+   "palabra": "congela",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 5,
+   "palabra": "prohibido",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 6,
+   "palabra": "ventana",
+   "tipo": "aire",
+   "n": 0
+  },
+  {
+   "escena": 6,
+   "palabra": "futuro",
+   "tipo": "ding",
+   "n": 0
+  }
+ ]
+}
