@@ -1,0 +1,160 @@
+{
+ "titulo": "La Estatua de la Libertad no era verde 🗽",
+ "descripcion": "Es de cobre y se fue poniendo verde ella sola con los años. ¿Lo sabías? #curiosidades #historia #sabiasque",
+ "tags": [
+  "curiosidades",
+  "estatua de la libertad",
+  "nueva york",
+  "historia",
+  "sabias que"
+ ],
+ "fuentes": [
+  "https://www.history.com/articles/statue-of-liberty-green-color-change",
+  "https://www.snopes.com/fact-check/statue-liberty-different-color/",
+  "https://copper.org/education/liberty/liberty_reclothed1.php",
+  "https://www.accuweather.com/en/weather-news/the-changing-face-of-lady-liberty/767769"
+ ],
+ "pronunciar": {
+  "1886": "mil ochocientos ochenta y seis",
+  "1906": "mil novecientos seis",
+  "2": "dos",
+  "30": "treinta"
+ },
+ "escenas": [
+  [
+   "La Estatua de la Libertad",
+   "¡no era verde!"
+  ],
+  [
+   "Cuando la estrenaron en 1886",
+   "era de color cobre,",
+   "como una moneda nueva."
+  ],
+  [
+   "Pero el aire, la lluvia y el mar",
+   "la fueron cambiando.",
+   "En unos 30 años, ¡toda verde!"
+  ],
+  [
+   "En 1906 quisieron pintarla,",
+   "y la gente se enfadó."
+  ],
+  [
+   "Y menos mal,",
+   "porque esa capa verde",
+   "protege el cobre de debajo."
+  ],
+  [
+   "Y ojo, que su piel de cobre",
+   "es tan fina como 2 monedas juntas."
+  ],
+  [
+   "Así que no está vieja.",
+   "¡Lleva puesto el abrigo!"
+  ]
+ ],
+ "sfx": [
+  {
+   "escena": 0,
+   "palabra": "no",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 0,
+   "palabra": "verde",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 1,
+   "palabra": "1886",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 1,
+   "palabra": "cobre",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 1,
+   "palabra": "moneda",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 2,
+   "palabra": "lluvia",
+   "tipo": "aire",
+   "n": 0
+  },
+  {
+   "escena": 2,
+   "palabra": "mar",
+   "tipo": "aire",
+   "n": 0
+  },
+  {
+   "escena": 2,
+   "palabra": "30",
+   "tipo": "subida",
+   "n": 0
+  },
+  {
+   "escena": 2,
+   "palabra": "toda",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 3,
+   "palabra": "pintarla",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 3,
+   "palabra": "enfadó",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 4,
+   "palabra": "capa",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 4,
+   "palabra": "protege",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 5,
+   "palabra": "fina",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 5,
+   "palabra": "monedas",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 6,
+   "palabra": "vieja",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 6,
+   "palabra": "abrigo",
+   "tipo": "ding",
+   "n": 0
+  }
+ ]
+}

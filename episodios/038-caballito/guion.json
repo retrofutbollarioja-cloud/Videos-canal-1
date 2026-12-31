@@ -1,0 +1,172 @@
+{
+ "titulo": "En los caballitos de mar, da a luz el papá 🌊",
+ "descripcion": "Ella pone los huevos y él se queda embarazado. ¿Te lo esperabas? #curiosidades #animales #sabiasque",
+ "tags": [
+  "curiosidades",
+  "caballito de mar",
+  "animales",
+  "mar",
+  "sabias que"
+ ],
+ "fuentes": [
+  "https://www.nationalgeographic.com/news/2002/6/seahorse-fathers-take-reins-in-childbirth/",
+  "https://oceanservice.noaa.gov/facts/seahorse.html",
+  "https://www.sciencenews.org/article/pregnant-and-still-macho",
+  "https://utmsi.utexas.edu/?p=4964"
+ ],
+ "pronunciar": {
+  "1000": "mil",
+  "2": "dos",
+  "4": "cuatro"
+ },
+ "escenas": [
+  [
+   "En los caballitos de mar,",
+   "¡es el papá quien da a luz!"
+  ],
+  [
+   "Ella le pone los huevos",
+   "en una bolsa",
+   "que él tiene en la barriga."
+  ],
+  [
+   "Y ahí los lleva",
+   "entre 2 y 4 semanas,",
+   "cada vez más gordo."
+  ],
+  [
+   "Cada mañana ella viene a verlo,",
+   "y bailan juntos,",
+   "agarrados de la cola."
+  ],
+  [
+   "Y un día... ¡pum!",
+   "Pueden salir hasta 1000 crías."
+  ],
+  [
+   "¿Y descansa? Qué va.",
+   "Algunos se quedan embarazados",
+   "otra vez ese mismo día."
+  ],
+  [
+   "Felicidades, papá.",
+   "Ve comprando pañales."
+  ]
+ ],
+ "sfx": [
+  {
+   "escena": 0,
+   "palabra": "papá",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 0,
+   "palabra": "luz",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 1,
+   "palabra": "huevos",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 1,
+   "palabra": "bolsa",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 1,
+   "palabra": "barriga",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 2,
+   "palabra": "2",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 2,
+   "palabra": "4",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 2,
+   "palabra": "gordo",
+   "tipo": "subida",
+   "n": 0
+  },
+  {
+   "escena": 3,
+   "palabra": "mañana",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 3,
+   "palabra": "bailan",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 3,
+   "palabra": "cola",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 4,
+   "palabra": "pum",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 4,
+   "palabra": "salir",
+   "tipo": "subida",
+   "n": 0
+  },
+  {
+   "escena": 4,
+   "palabra": "1000",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 5,
+   "palabra": "va",
+   "tipo": "golpe",
+   "n": 0
+  },
+  {
+   "escena": 5,
+   "palabra": "otra",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 5,
+   "palabra": "día",
+   "tipo": "ding",
+   "n": 0
+  },
+  {
+   "escena": 6,
+   "palabra": "papá",
+   "tipo": "pop",
+   "n": 0
+  },
+  {
+   "escena": 6,
+   "palabra": "pañales",
+   "tipo": "ding",
+   "n": 0
+  }
+ ]
+}
