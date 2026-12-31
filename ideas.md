@@ -5,11 +5,9 @@
 - Los camaleones no cambian de color sobre todo para camuflarse
 - El kétchup se vendió como medicina (contarlo como historia, sin consejo de salud)
 - La zanahoria antes era morada (el origen de la naranja se discute: decirlo)
-- En los caballitos de mar, el que da a luz es el macho
 - Los cuervos reconocen caras y las recuerdan
-- La Estatua de la Libertad era de color cobre
 - El chocolate blanco no lleva pasta de cacao, solo su manteca
-- Las huellas de la Luna pueden durar millones de años
+- Las huellas de los astronautas siguen en la Luna (OJO: no decir «millones de años»; la NASA dijo en 2016 que decenas de miles, y otros hablan de millones. Contarlo con esa duda)
 
 (Comprobar siempre el dato. Si no se sostiene, descartarlo y pasar a otro.)
 

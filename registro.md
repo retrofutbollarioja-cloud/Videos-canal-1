@@ -28,8 +28,8 @@
 | 024 | La miel puede durar miles de años | 25-12: publicado. YouTube 10:00 · Instagram 18:00 |
 | 025 | Los plátanos son un poco radiactivos | 26-12: publicado en las dos redes a las 10:00 |
 | 026 | Los koalas tienen huellas dactilares como las tuyas | 30-12: publicado en las dos redes a las 10:00 |
-| 027 | La lengua no tiene zonas para cada sabor | 31-12 (A). Programado en las dos redes (Zernio 6b300bb81ac0689b04782387 · Buffer 6b300bc608ffecf39e95f80f) |
-| 028 | Oxford es más antigua que el Imperio azteca | 31-12 (B). Programado en las dos redes (Zernio 6b300bb959089fd933d8caa3 · Buffer 6b300bc7b240e18b87110eec) |
+| 027 | La lengua no tiene zonas para cada sabor | 31-12: publicado en las dos redes a las 10:00 |
+| 028 | Oxford es más antigua que el Imperio azteca | 31-12: publicado. YouTube 16:00 · Instagram 18:00 |
 | 029 | Los pingüinos que regalan piedras a su pareja | 1-1-2027 (A). Programado en las dos redes (Zernio 6b315d7650487443d5e56cdb · Buffer 6b315d83becfa98201953652) |
 | 030 | En Saturno podrían llover diamantes (hipótesis) | 1-1-2027 (B). Programado en las dos redes (Zernio 6b315d7750487443d5e56cde · Buffer 6b315d84ff2c8162da800f60) |
 | 031 | El caracol que durmió casi 4 años pegado a un cartón | 2-1-2027 (A). Programado en las dos redes (Zernio 6b32af82a3cbe6d3f6c97b09 · Buffer 6b32af92308dc3a0c63addc1) |
@@ -38,5 +38,7 @@
 | 034 | Más árboles en la Tierra que estrellas en la Vía Láctea (estimación) | 3-1-2027 (B). Programado en las dos redes (Zernio 6b3400a8e44e4602b5995c3b · Buffer 6b3400b883506ddadddf2bd5) |
 | 035 | Las mariposas saborean con las patas | 4-1-2027 (A). Programado en las dos redes (Zernio 6b355226bffa471141162ff4 · Buffer 6b3552351ce30ac4b70e5b19) |
 | 036 | Rusia y Estados Unidos, a menos de 4 km (islas Diómedes) | 4-1-2027 (B). Programado en las dos redes (Zernio 6b355227a893b8548c0b9a26 · Buffer 6b3552361ce30ac4b70e5b22). No moverlo de día: los calendarios del dibujo dicen «lunes 4» y «martes 5» |
+| 037 | La Estatua de la Libertad era de color cobre | 5-1-2027 (A). Programado en las dos redes (Zernio 6b36a3a120a43d8e3b81fec7 · Buffer 6b36a3b1bb0f54f22d0721b9) |
+| 038 | En los caballitos de mar da a luz el papá | 5-1-2027 (B). Programado en las dos redes (Zernio 6b36a3a2a3bc3d499a11ded9 · Buffer 6b36a3b1897ea2906638e07f) |
 
-Al 30-12 por la noche: del 31-12 al 4-1-2027 completos en las dos redes. Lo siguiente es el 5-1-2027 (A y B, los dos nuevos).
+Al 31-12 por la noche: del 1-1 al 5-1-2027 completos en las dos redes. Lo siguiente es el 6-1-2027 (A y B, los dos nuevos).
