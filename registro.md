@@ -30,8 +30,8 @@
 | 026 | Los koalas tienen huellas dactilares como las tuyas | 30-12: publicado en las dos redes a las 10:00 |
 | 027 | La lengua no tiene zonas para cada sabor | 31-12: publicado en las dos redes a las 10:00 |
 | 028 | Oxford es más antigua que el Imperio azteca | 31-12: publicado. YouTube 16:00 · Instagram 18:00 |
-| 029 | Los pingüinos que regalan piedras a su pareja | 1-1-2027 (A). Programado en las dos redes (Zernio 6b315d7650487443d5e56cdb · Buffer 6b315d83becfa98201953652) |
-| 030 | En Saturno podrían llover diamantes (hipótesis) | 1-1-2027 (B). Programado en las dos redes (Zernio 6b315d7750487443d5e56cde · Buffer 6b315d84ff2c8162da800f60) |
+| 029 | Los pingüinos que regalan piedras a su pareja | 1-1-2027: publicado en las dos redes a las 10:00 |
+| 030 | En Saturno podrían llover diamantes (hipótesis) | 1-1-2027: publicado. YouTube 16:00 · Instagram 18:00 |
 | 031 | El caracol que durmió casi 4 años pegado a un cartón | 2-1-2027 (A). Programado en las dos redes (Zernio 6b32af82a3cbe6d3f6c97b09 · Buffer 6b32af92308dc3a0c63addc1) |
 | 032 | Australia es más ancha que la Luna | 2-1-2027 (B). Programado en las dos redes (Zernio 6b32af83cf2efd42711d4b61 · Buffer 6b32af93b3ada339867b3823) |
 | 033 | Cada delfín tiene una especie de nombre: un silbido | 3-1-2027 (A). Programado en las dos redes (Zernio 6b3400a80f76463581d7d6a0 · Buffer 6b3400b72a68e87cc6784f77) |
@@ -40,5 +40,7 @@
 | 036 | Rusia y Estados Unidos, a menos de 4 km (islas Diómedes) | 4-1-2027 (B). Programado en las dos redes (Zernio 6b355227a893b8548c0b9a26 · Buffer 6b3552361ce30ac4b70e5b22). No moverlo de día: los calendarios del dibujo dicen «lunes 4» y «martes 5» |
 | 037 | La Estatua de la Libertad era de color cobre | 5-1-2027 (A). Programado en las dos redes (Zernio 6b36a3a120a43d8e3b81fec7 · Buffer 6b36a3b1bb0f54f22d0721b9) |
 | 038 | En los caballitos de mar da a luz el papá | 5-1-2027 (B). Programado en las dos redes (Zernio 6b36a3a2a3bc3d499a11ded9 · Buffer 6b36a3b1897ea2906638e07f) |
+| 039 | Las huellas de los astronautas siguen en la Luna (duración discutida) | 6-1-2027 (A). Programado en las dos redes (Zernio 6b37f68328c4b68040474978 · Buffer 6b37f694392b2fb2d3da580f) |
+| 040 | Los cuervos recuerdan la cara de quien se porta mal con ellos | 6-1-2027 (B). Programado en las dos redes (Zernio 6b37f68358eee82f56fe79d7 · Buffer 6b37f6945491fab3504c8989) |
 
-Al 31-12 por la noche: del 1-1 al 5-1-2027 completos en las dos redes. Lo siguiente es el 6-1-2027 (A y B, los dos nuevos).
+Al 1-1 por la noche: del 2-1 al 6-1-2027 completos en las dos redes. Lo siguiente es el 7-1-2027 (A y B, los dos nuevos).
