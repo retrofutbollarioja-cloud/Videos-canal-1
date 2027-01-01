@@ -1,0 +1,165 @@
+{
+ "titulo": "Las huellas de los astronautas siguen en la Luna 👣",
+ "descripcion": "Allí no hay viento ni lluvia que las borre. ¿Cuánto crees que durarán? #curiosidades #espacio #sabiasque",
+ "tags": [
+  "curiosidades",
+  "luna",
+  "astronautas",
+  "espacio",
+  "sabias que"
+ ],
+ "fuentes": [
+  "https://www.space.com/12846-apollo-moon-landing-sites-flags-footprints.html",
+  "https://www.space.com/14740-footprints-moon.html",
+  "https://ucmp.berkeley.edu/science/trackways/photo4_popup.php",
+  "https://bigthink.com/starts-with-a-bang/astronaut-footprints-disappearing-moon/",
+  "https://www.nasa.gov/press-release/goddard/2016/lro-lunar-cratering",
+  "https://news.asu.edu/content/new-lroc-images-offer-sharper-views-apollo-12-14-17-sites"
+ ],
+ "pronunciar": {
+  "5": "cinco"
+ },
+ "escenas": [
+  [
+   "Las huellas de los astronautas",
+   "¡siguen en la Luna!"
+  ],
+  [
+   "Allí no hay viento que las borre",
+   "ni lluvia que las limpie."
+  ],
+  [
+   "Y se han visto desde arriba:",
+   "una sonda fotografió",
+   "sus caminitos."
+  ],
+  [
+   "¿Son eternas? Pues no.",
+   "Del espacio caen",
+   "piedrecitas diminutas",
+   "que las van gastando."
+  ],
+  [
+   "¿Cuánto durarán? No está claro:",
+   "unos dicen decenas de miles de años,",
+   "y otros, millones."
+  ],
+  [
+   "Y tú, fregando el suelo",
+   "para que dure limpio",
+   "5 minutos."
+  ]
+ ],
+ "sfx": [
+  {
+   "escena": 0,
+   "palabra": "huellas",
+   "tipo": "pop"
+  },
+  {
+   "escena": 0,
+   "palabra": "siguen",
+   "tipo": "pop",
+   "tono": 640
+  },
+  {
+   "escena": 0,
+   "palabra": "Luna",
+   "tipo": "ding"
+  },
+  {
+   "escena": 1,
+   "palabra": "viento",
+   "tipo": "aire"
+  },
+  {
+   "escena": 1,
+   "palabra": "borre",
+   "tipo": "golpe"
+  },
+  {
+   "escena": 1,
+   "palabra": "lluvia",
+   "tipo": "aire"
+  },
+  {
+   "escena": 1,
+   "palabra": "limpie",
+   "tipo": "golpe"
+  },
+  {
+   "escena": 2,
+   "palabra": "sonda",
+   "tipo": "pop"
+  },
+  {
+   "escena": 2,
+   "palabra": "fotografió",
+   "tipo": "ding"
+  },
+  {
+   "escena": 2,
+   "palabra": "caminitos",
+   "tipo": "pop",
+   "tono": 640
+  },
+  {
+   "escena": 3,
+   "palabra": "eternas",
+   "tipo": "ding"
+  },
+  {
+   "escena": 3,
+   "palabra": "no",
+   "tipo": "golpe"
+  },
+  {
+   "escena": 3,
+   "palabra": "caen",
+   "tipo": "aire"
+  },
+  {
+   "escena": 3,
+   "palabra": "piedrecitas",
+   "tipo": "pop",
+   "tono": 700
+  },
+  {
+   "escena": 3,
+   "palabra": "diminutas",
+   "tipo": "pop",
+   "tono": 800
+  },
+  {
+   "escena": 4,
+   "palabra": "claro",
+   "tipo": "pop"
+  },
+  {
+   "escena": 4,
+   "palabra": "decenas",
+   "tipo": "pop",
+   "tono": 420
+  },
+  {
+   "escena": 4,
+   "palabra": "millones",
+   "tipo": "subida"
+  },
+  {
+   "escena": 5,
+   "palabra": "fregando",
+   "tipo": "aire"
+  },
+  {
+   "escena": 5,
+   "palabra": "limpio",
+   "tipo": "ding"
+  },
+  {
+   "escena": 5,
+   "palabra": "minutos",
+   "tipo": "golpe"
+  }
+ ]
+}

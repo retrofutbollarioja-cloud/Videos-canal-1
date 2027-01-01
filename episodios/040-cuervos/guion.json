@@ -1,0 +1,149 @@
+{
+ "titulo": "Los cuervos no olvidan tu cara 🐦‍⬛",
+ "descripcion": "Un grupo estuvo unos 17 años riñendo a la misma máscara. ¿Tú eres tan rencoroso? #curiosidades #animales #sabiasque",
+ "tags": [
+  "curiosidades",
+  "cuervos",
+  "animales",
+  "aves",
+  "sabias que"
+ ],
+ "fuentes": [
+  "https://urban.uw.edu/news/crows-hold-grudges-against-individual-humans-for-up-to-17-years",
+  "https://www.startribune.com/if-you-think-you-can-hold-a-grudge-consider-the-crow/601184711",
+  "https://nwf.org/Magazines/National-Wildlife/2013/DecJan/Animals/Crows-Recognizing-Faces",
+  "https://theconversation.com/never-cross-a-crow-it-will-remember-your-face-2121"
+ ],
+ "pronunciar": {
+  "7": "siete",
+  "17": "diecisiete"
+ },
+ "escenas": [
+  [
+   "Si te portas mal con un cuervo,",
+   "¡se queda con tu cara!"
+  ],
+  [
+   "Unos científicos se pusieron",
+   "una máscara muy fea",
+   "y atraparon a 7."
+  ],
+  [
+   "Luego los soltaron.",
+   "Pero cada vez que volvía la máscara...",
+   "¡menuda bronca!"
+  ],
+  [
+   "Con otra máscara distinta,",
+   "casi ni caso."
+  ],
+  [
+   "Y se corrió la voz:",
+   "también le gritaban cuervos",
+   "que no estaban aquel día."
+  ],
+  [
+   "El enfado duró",
+   "¡unos 17 años!"
+  ],
+  [
+   "Así que tú, al cuervo,",
+   "salúdalo siempre."
+  ]
+ ],
+ "sfx": [
+  {
+   "escena": 0,
+   "palabra": "mal",
+   "tipo": "pop"
+  },
+  {
+   "escena": 0,
+   "palabra": "cara",
+   "tipo": "ding"
+  },
+  {
+   "escena": 1,
+   "palabra": "máscara",
+   "tipo": "pop"
+  },
+  {
+   "escena": 1,
+   "palabra": "fea",
+   "tipo": "golpe"
+  },
+  {
+   "escena": 1,
+   "palabra": "atraparon",
+   "tipo": "aire"
+  },
+  {
+   "escena": 1,
+   "palabra": "7",
+   "tipo": "ding"
+  },
+  {
+   "escena": 2,
+   "palabra": "soltaron",
+   "tipo": "subida"
+  },
+  {
+   "escena": 2,
+   "palabra": "volvía",
+   "tipo": "pop",
+   "tono": 350
+  },
+  {
+   "escena": 2,
+   "palabra": "bronca",
+   "tipo": "golpe"
+  },
+  {
+   "escena": 3,
+   "palabra": "distinta",
+   "tipo": "pop"
+  },
+  {
+   "escena": 3,
+   "palabra": "caso",
+   "tipo": "pop",
+   "tono": 380
+  },
+  {
+   "escena": 4,
+   "palabra": "voz",
+   "tipo": "pop"
+  },
+  {
+   "escena": 4,
+   "palabra": "gritaban",
+   "tipo": "golpe"
+  },
+  {
+   "escena": 4,
+   "palabra": "estaban",
+   "tipo": "pop",
+   "tono": 700
+  },
+  {
+   "escena": 5,
+   "palabra": "duró",
+   "tipo": "subida"
+  },
+  {
+   "escena": 5,
+   "palabra": "años",
+   "tipo": "ding"
+  },
+  {
+   "escena": 6,
+   "palabra": "cuervo",
+   "tipo": "pop"
+  },
+  {
+   "escena": 6,
+   "palabra": "siempre",
+   "tipo": "ding"
+  }
+ ]
+}
